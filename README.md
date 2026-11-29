@@ -11,8 +11,8 @@ AI verdicts are published here; the others stay private.
 
 Each entry has the artist's name, a confidence from 0 to 100, and the
 artist's Spotify or YouTube channel ID when known. The extension's filtering
-mode decides which confidences block a song: Optimal blocks at 95 or more,
-Aggressive at 60 or more.
+mode decides which confidences block a song: Optimal blocks at 94 or more,
+Aggressive at 80 or more.
 
 `calibrated` turns true once the confidences have been checked against
 artists known to be AI-generated and artists known to be people. Until then,
