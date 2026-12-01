@@ -2,8 +2,308 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-11-30T11:32:04.184Z",
+ "updated": "2026-12-01T11:30:28.129Z",
  "artists": [
+  {
+   "name": "Isabela Pires",
+   "spotifyId": "5sKcKTRPiUvNNpXo8aM6US"
+  },
+  {
+   "name": "Marya Mayan",
+   "spotifyId": "5gv6qaIWqJ9lwr48CpW2AD"
+  },
+  {
+   "name": "Apelislin",
+   "spotifyId": "7GXJUUWowZ1dJ8PzT8jDYl"
+  },
+  {
+   "name": "SouLara Rose",
+   "spotifyId": "0wwhEcDid5PPNwjAhn8R8Q"
+  },
+  {
+   "name": "Matangi Devi",
+   "spotifyId": "0bd9mJDCr7Mvqe2tx9H3k0"
+  },
+  {
+   "name": "Etelea",
+   "spotifyId": "6LxUCHR7rfHE0466mJjRvp"
+  },
+  {
+   "name": "Egyptian Pharaoh",
+   "spotifyId": "0CzIrXUQwmbY28WCcHdwMa"
+  },
+  {
+   "name": "ZYREE",
+   "spotifyId": "1F1MpqPse3mCimDBFD96V4"
+  },
+  {
+   "name": "NOCYTRA",
+   "spotifyId": "2xKWD3ybkMc1oSswnBQ595"
+  },
+  {
+   "name": "DJ Al Dente",
+   "spotifyId": "3XXVReQEXSJlmhSfbeY0qP"
+  },
+  {
+   "name": "Italian Vintage",
+   "spotifyId": "70Ce75uXBzSbggQ2aOVeK5"
+  },
+  {
+   "name": "Soul Blues Lovers",
+   "spotifyId": "5ZMnP5nHkmD7dBv01SNRvQ"
+  },
+  {
+   "name": "SYLVIA DIANA",
+   "spotifyId": "4JohzuGaTjU3uRGTCfT07f"
+  },
+  {
+   "name": "Willie Dawson",
+   "spotifyId": "2YofO4cb2fJatM5H5JnULc"
+  },
+  {
+   "name": "Harlan Hayes",
+   "spotifyId": "5zqKlXvMp3j9hFiGKHjHEv"
+  },
+  {
+   "name": "Blues do Reino",
+   "spotifyId": "4jclmvbIdoFr1aHvfn0n2D"
+  },
+  {
+   "name": "Lana Rosewood",
+   "spotifyId": "0a95ZlYCM7ewDzm8Pe7u9Y"
+  },
+  {
+   "name": "OlkoKoko",
+   "spotifyId": "4ZluEuhOEe2EWkV2eH5lSL"
+  },
+  {
+   "name": "Luna Azul",
+   "spotifyId": "0tfZwbM0uyg0EHejsadoFX"
+  },
+  {
+   "name": "Raggarea Sound",
+   "spotifyId": "2Iej3ruiRoL4b0rjjGdSNx"
+  },
+  {
+   "name": "Good Feeling Music",
+   "spotifyId": "0jV3Rb9HIWXu3eCzmLih7B"
+  },
+  {
+   "name": "Sweetwater Rodeo",
+   "spotifyId": "3fsXRDGY79ZPWxIOPUBtde"
+  },
+  {
+   "name": "Hungry Mo",
+   "spotifyId": "3Esw0tOIgAGa1GDeL1jXaq"
+  },
+  {
+   "name": "John Raye",
+   "spotifyId": "3YXA0fhmCVbZA4wxREu3xv"
+  },
+  {
+   "name": "Afrobee",
+   "spotifyId": "6q7qqfD4awgYT5wjKSrxla"
+  },
+  {
+   "name": "Zephyr Wolf",
+   "spotifyId": "2yIM6uVuxYaEWFFS1NreuJ"
+  },
+  {
+   "name": "Jax Wilder",
+   "spotifyId": "5QKCNp5lFWOL9ILPUFpLHe"
+  },
+  {
+   "name": "Hunter Rayne",
+   "spotifyId": "2z1NjS9kPES51ia0QEwtbF"
+  },
+  {
+   "name": "Caleth",
+   "spotifyId": "1jw3BBSczhNe6ZsnoY4Pji"
+  },
+  {
+   "name": "Crisart Music",
+   "spotifyId": "2kubpqNUWDtnAVmDhRb21C"
+  },
+  {
+   "name": "Heartfelt Official",
+   "spotifyId": "2IikjlBqZ5AfsPEI7eY8be"
+  },
+  {
+   "name": "AMYRA",
+   "spotifyId": "1EOfphnVhc7ale0wpzt7aI"
+  },
+  {
+   "name": "Alain Rine",
+   "spotifyId": "6l43vhwQCIdtXcPtVYjN1R"
+  },
+  {
+   "name": "Alek Human",
+   "spotifyId": "5tJVnsNgFJaDEIkKZOehPl"
+  },
+  {
+   "name": "james huck",
+   "spotifyId": "0M2hOxgajqBUC2l0AgdFvz"
+  },
+  {
+   "name": "JahBeard",
+   "spotifyId": "6a6LLSXRI5R2O5raowvirW"
+  },
+  {
+   "name": "Ljumamuza",
+   "spotifyId": "0nGUtrbdxn6VwemrJuKAFL"
+  },
+  {
+   "name": "D. Cunha Miguel",
+   "spotifyId": "5wgTrXawfy0U1OuoIVRxQr"
+  },
+  {
+   "name": "Suspicious Unicorn",
+   "spotifyId": "44OWtiaF1kBLeyf5Bsgmd7"
+  },
+  {
+   "name": "Moonwalkermusic",
+   "spotifyId": "7xkQYRktUGpbidWCKLvn5B"
+  },
+  {
+   "name": "Velvet Voice Blues",
+   "spotifyId": "707ox441CV0e4vSZjYiNmW"
+  },
+  {
+   "name": "Murat Koff",
+   "spotifyId": "3v9Slacw2cps9nHNFLgmNa"
+  },
+  {
+   "name": "Mostafa Elsaadi",
+   "spotifyId": "5yO3tTZwgfUbWK27ZDblIr"
+  },
+  {
+   "name": "ELYN LANE",
+   "spotifyId": "3sX31lm2BBNesHBMYBpn73"
+  },
+  {
+   "name": "Sephra",
+   "spotifyId": "4ZVOiKH611zJ0hgjCQOtL1"
+  },
+  {
+   "name": "Will Thiery",
+   "spotifyId": "6KG5lDEJ2JJROYbmJNbYcG"
+  },
+  {
+   "name": "Hurricane James Blues Project",
+   "spotifyId": "1gb14bhpHaxpD0WmQE7G3y"
+  },
+  {
+   "name": "Diane Rose",
+   "spotifyId": "2yiSXMzDLcK0K6xNdMGcNp"
+  },
+  {
+   "name": "KNGDM REVIVAL",
+   "spotifyId": "3BFIXVgJX281vNB2AJEvMm"
+  },
+  {
+   "name": "TheHouseArchives",
+   "spotifyId": "0e1gFJkJfr55ZjWTAvcQRG"
+  },
+  {
+   "name": "Mke",
+   "spotifyId": "6S8U9lAVWfyvrU6B7jl7vU"
+  },
+  {
+   "name": "Princee2.0",
+   "spotifyId": "1mpqTx9Tpu2hXTiUvX9nUK"
+  },
+  {
+   "name": "Same Soul",
+   "spotifyId": "1ya5Nl0pAfueqSJEukhGsz"
+  },
+  {
+   "name": "Phantom Beats SA",
+   "spotifyId": "1FEsnfuRaVovmmB1XxeX8V"
+  },
+  {
+   "name": "Trayda",
+   "spotifyId": "1blcLa1kL8rVySUtDjM7vd"
+  },
+  {
+   "name": "Marco Cartwright",
+   "spotifyId": "1hAlCwa4XeagxKOAklHm25"
+  },
+  {
+   "name": "Joyful Noize",
+   "spotifyId": "1W5wn62kwIAxNTPjSYhyOw"
+  },
+  {
+   "name": "Zavyre",
+   "spotifyId": "1W05ID4wFnAcO4QiQ3yfwC"
+  },
+  {
+   "name": "Cinek",
+   "spotifyId": "5dEdD5QxtgaxojV1jCeZBj"
+  },
+  {
+   "name": "Sc@rlet Echos",
+   "spotifyId": "2hX9hyTh0Hzlb9vYFzVQaJ"
+  },
+  {
+   "name": "miss rany",
+   "spotifyId": "1yIBO2qxIsRLLUpkXN8hhG"
+  },
+  {
+   "name": "NIFANA",
+   "spotifyId": "3pOdDGIyaRmNJAX56g0ZxE"
+  },
+  {
+   "name": "germinie",
+   "spotifyId": "2DHntHczGKIB4wVXwlO7eg"
+  },
+  {
+   "name": "NORIUS",
+   "spotifyId": "6EVKODeisE2HvfvYXe8ANy"
+  },
+  {
+   "name": "Zaden",
+   "spotifyId": "5ZAGtJ1fsblOrJXDtG8VFJ"
+  },
+  {
+   "name": "ADIKTSOUND",
+   "spotifyId": "4goxsoNmiPUKoSKz8GNlZQ"
+  },
+  {
+   "name": "Lavelle Rose",
+   "spotifyId": "5qZ2argYzUSNkFDcxheCjq"
+  },
+  {
+   "name": "Miss Tyka",
+   "spotifyId": "4lqHr3XDrKeedhONQwS5Hg"
+  },
+  {
+   "name": "april bloom",
+   "spotifyId": "0mzI3ICCnos4LZe2c9M3tb"
+  },
+  {
+   "name": "Summer Martin",
+   "spotifyId": "3ofHJOpy368pHMZB5QeCS9"
+  },
+  {
+   "name": "New Path Worship",
+   "spotifyId": "4yCUY08zixGRrIgIpre2Hx"
+  },
+  {
+   "name": "Mesly NIATIS",
+   "spotifyId": "0vDFB7TgDOB8KGX6lcJ5dv"
+  },
+  {
+   "name": "Edifying Soul",
+   "spotifyId": "2CVIlj5KuD8d3LrHsnX9Fx"
+  },
+  {
+   "name": "Alchemist Harmony",
+   "spotifyId": "0ynduIYh09GBDkCFJnHS7j"
+  },
+  {
+   "name": "Rina wangsu",
+   "spotifyId": "6rC0524jQbr7xcTt5CtyMV"
+  },
   {
    "name": "ALL41",
    "spotifyId": "2DClqe9oNk1Nn9UyflnWts"
