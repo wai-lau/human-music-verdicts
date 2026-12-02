@@ -1,6 +1,6 @@
 {
   "name": "Human Music verdicts",
-  "updated": "2026-11-25T21:29:37.291Z",
+  "updated": "2026-12-02T07:43:33.633Z",
   "calibrated": true,
   "artists": [
     {
@@ -96,6 +96,12 @@
       "checked": "2026-11-22"
     },
     {
+      "name": "Exolyte",
+      "verdict": "ai",
+      "confidence": 90,
+      "checked": "2026-12-02"
+    },
+    {
       "name": "Farfel",
       "verdict": "ai",
       "confidence": 94,
@@ -143,6 +149,12 @@
         "Let's Take Flight",
         "You're So Electric"
       ]
+    },
+    {
+      "name": "Nathan Well",
+      "verdict": "ai",
+      "confidence": 94,
+      "checked": "2026-12-01"
     },
     {
       "name": "Party Tunes",
@@ -223,6 +235,12 @@
       "verdict": "ai",
       "confidence": 94,
       "checked": "2026-11-22"
+    },
+    {
+      "name": "ZBDYZ",
+      "verdict": "ai",
+      "confidence": 90,
+      "checked": "2026-12-02"
     }
   ]
 }
