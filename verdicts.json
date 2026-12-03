@@ -1,6 +1,6 @@
 {
   "name": "Human Music verdicts",
-  "updated": "2026-12-02T07:43:33.633Z",
+  "updated": "2026-12-03T07:43:36.116Z",
   "calibrated": true,
   "artists": [
     {
@@ -108,12 +108,6 @@
       "checked": "2026-11-22"
     },
     {
-      "name": "FThowmuchbpm",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-25"
-    },
-    {
       "name": "Kano Choir",
       "verdict": "ai",
       "confidence": 94,
@@ -161,6 +155,12 @@
       "verdict": "ai",
       "confidence": 94,
       "checked": "2026-11-22"
+    },
+    {
+      "name": "Phonk King",
+      "verdict": "ai",
+      "confidence": 82,
+      "checked": "2026-12-02"
     },
     {
       "name": "ROSSO MUSIC",
