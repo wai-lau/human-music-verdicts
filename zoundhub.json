@@ -2,8 +2,213 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-03T11:33:33.703Z",
+ "updated": "2026-12-04T11:40:42.621Z",
  "artists": [
+  {
+   "name": "Ogień i atrament",
+   "spotifyId": "12kIjgbbOl7GktRm8xpQvW"
+  },
+  {
+   "name": "PollyTunes",
+   "spotifyId": "3u8792lAS6yKrg3FW29pDg"
+  },
+  {
+   "name": "Empatyczny.AI",
+   "spotifyId": "6yaKADiuJi3rumqemEUgq2"
+  },
+  {
+   "name": "Y.K. Music",
+   "spotifyId": "4HeQ8GDSccnHdRSzCKhZHV"
+  },
+  {
+   "name": "Bagryana Nebo",
+   "spotifyId": "3DyOXxM4isSsWL1Yfnd44r"
+  },
+  {
+   "name": "Марго Нуар",
+   "spotifyId": "7GK0vYjVyskiiZE35PhfPe"
+  },
+  {
+   "name": "SHAQINA",
+   "spotifyId": "4k07PwcMTheuArviYIlmqU"
+  },
+  {
+   "name": "Александра Чистякова",
+   "spotifyId": "3isItKq6a7BecUqZDGRu4t"
+  },
+  {
+   "name": "ENZRO",
+   "spotifyId": "2dI6ZwOr4oYRIwuwosAhYJ"
+  },
+  {
+   "name": "Фара Ночи",
+   "spotifyId": "6Ynw1fwPAAY2DsmUbDUnvK"
+  },
+  {
+   "name": "InskarFolk",
+   "spotifyId": "77MI2oax1R5hPCLMTln41X"
+  },
+  {
+   "name": "LeoniDъ",
+   "spotifyId": "1plHItjg0jST1DJv7y5uaL"
+  },
+  {
+   "name": "Клим Добров",
+   "spotifyId": "7nXNmQdfWkbChV6naQSdCc"
+  },
+  {
+   "name": "Sound From R.K",
+   "spotifyId": "0xnXlKIrBf0tFbJojPMwbW"
+  },
+  {
+   "name": "Chosen Rhythm",
+   "spotifyId": "5PZnsweACr4xoXHmA1zokY"
+  },
+  {
+   "name": "Velia B.",
+   "spotifyId": "1lqNwmV3vivVOJtaUawbHB"
+  },
+  {
+   "name": "GsKan",
+   "spotifyId": "5JuiP4M85ekBmFcZBJ1EAM"
+  },
+  {
+   "name": "Cathouse Kings",
+   "spotifyId": "3EB5Y21onDt8RW4Wwlb6uH"
+  },
+  {
+   "name": "Fentz Felicia Ann",
+   "spotifyId": "7c6wQWh9hOYp5wg5FiKe5U"
+  },
+  {
+   "name": "Dead Love Drive",
+   "spotifyId": "7zwlrq16O2YKJZCrjO7JsB"
+  },
+  {
+   "name": "Maxen Lynch",
+   "spotifyId": "5yKuSdueGYZNk5MVTSXNoG"
+  },
+  {
+   "name": "The Dark Country West Music",
+   "spotifyId": "0FzbT6LicIsAZN4w3c2P63"
+  },
+  {
+   "name": "Black Saddle Radio",
+   "spotifyId": "4xZ3XW5YfGSmERO4EgyVUf"
+  },
+  {
+   "name": "Tom Horn",
+   "spotifyId": "3whm07fFllm4nEEataubw5"
+  },
+  {
+   "name": "Anatolian",
+   "spotifyId": "61K9oFPNqhqZxxvl9fdzVN",
+   "idOnly": true
+  },
+  {
+   "name": "Mebrure",
+   "spotifyId": "4jCnnQ6alF5PKST5XwSOz7"
+  },
+  {
+   "name": "Fatih Özmen",
+   "spotifyId": "0VlkVTmtfznp2j32oAdFGW"
+  },
+  {
+   "name": "ALANÇA MUSIC",
+   "spotifyId": "3090yaYCrK4Tw5yECpxt9n"
+  },
+  {
+   "name": "Asena Esma",
+   "spotifyId": "0PbQjrj0ylLsc4DErAG10u"
+  },
+  {
+   "name": "Kurdish Echoes",
+   "spotifyId": "4vLZS9aoqymKTeihpBixx9"
+  },
+  {
+   "name": "Alaz Anatolia",
+   "spotifyId": "78vE3sUREu2qHdgb4zG9BA"
+  },
+  {
+   "name": "Alpi",
+   "spotifyId": "3noRQsxgmaxZWTkl7WEqN2"
+  },
+  {
+   "name": "Anatolia Synth Core",
+   "spotifyId": "78rK2eJoJ5tNkdfM4djeO0"
+  },
+  {
+   "name": "Zoermod",
+   "spotifyId": "0hnnOSsKQYuJDgYtwWeJFR"
+  },
+  {
+   "name": "Canan Kurudere",
+   "spotifyId": "51sPgBMSsCfNewPK60EZsi"
+  },
+  {
+   "name": "Ayhan Kurudere",
+   "spotifyId": "2hrOs0YCguaJPRIbYOJvvQ"
+  },
+  {
+   "name": "Candemirtheater",
+   "spotifyId": "45nRZ7ZmDQ6RCuXHEcQD7Q"
+  },
+  {
+   "name": "Mira Official",
+   "spotifyId": "6CWzEDK9fwhAo9oCmJ0pIR"
+  },
+  {
+   "name": "Anatolian Rust",
+   "spotifyId": "7hthIou9AV0m8xf0mlXWIs"
+  },
+  {
+   "name": "Nilshe",
+   "spotifyId": "7MsdII5iSz6MOy2nhxnmES"
+  },
+  {
+   "name": "Nun Sultan",
+   "spotifyId": "6bSk4vEa9geoqwrhIzvtUm"
+  },
+  {
+   "name": "Sofrae",
+   "spotifyId": "6iA5eiq3MYJB1sb9ujfFsd"
+  },
+  {
+   "name": "Ludo Waves",
+   "spotifyId": "1HM5u3RAyA4s6XVjHMVK0a"
+  },
+  {
+   "name": "Praia Do Sul",
+   "spotifyId": "6InbboayW8zBhRYJHE5Ayy"
+  },
+  {
+   "name": "Luna Valley",
+   "spotifyId": "4Szq7bMxnjuhtTnxdi06yY"
+  },
+  {
+   "name": "Bossa Nova Brain",
+   "spotifyId": "7ugcRmJRDrGCuVZOTcoTiG"
+  },
+  {
+   "name": "The House Of Bossa",
+   "spotifyId": "2ovAI6iklAN2HlUuJDlNMT"
+  },
+  {
+   "name": "Oliver Soren",
+   "spotifyId": "62SLGbANBx7orRK24SKmnQ"
+  },
+  {
+   "name": "Zafirina",
+   "spotifyId": "0NKqex6vLHfviOwd59ciha"
+  },
+  {
+   "name": "Gislei Costa",
+   "spotifyId": "7mXi1bbY7CbMep9bOaBZ6u"
+  },
+  {
+   "name": "Paranapanema",
+   "spotifyId": "2vBC5HakmxPqyS1ZywQ7Ko"
+  },
   {
    "name": "Bang Yan",
    "spotifyId": "1cVK7toWL7pcpX7uHZ1ZDx"
