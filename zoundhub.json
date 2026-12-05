@@ -2,8 +2,197 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-04T11:40:42.621Z",
+ "updated": "2026-12-05T11:36:20.787Z",
  "artists": [
+  {
+   "name": "Elara James",
+   "spotifyId": "2cyqcaaEct4GryKbLrHv9D"
+  },
+  {
+   "name": "Battlecalls",
+   "spotifyId": "7uY3Jvlh3QyipgvnK3NMt6"
+  },
+  {
+   "name": "Morally Grey Music",
+   "spotifyId": "4FwLgyQe3t26XjE1FyDP6U"
+  },
+  {
+   "name": "Sigurd Skull-Splitter",
+   "spotifyId": "2qOiR5WLbiD4lTUjPjjGUb"
+  },
+  {
+   "name": "RoxiLulla",
+   "spotifyId": "3XVNT93FIxRXVHjdlU9uCh"
+  },
+  {
+   "name": "VALKYRASTORM",
+   "spotifyId": "1Mo8EsT6XLGn00mraJQO4O"
+  },
+  {
+   "name": "Fektep",
+   "spotifyId": "2ntf2GDjFpJdkH5AmGZjbH"
+  },
+  {
+   "name": "Noellah Dabs",
+   "spotifyId": "7c63CwmsRnAtP6oTZqKzzn"
+  },
+  {
+   "name": "Valdraumr",
+   "spotifyId": "1Qk5HnCvYDniM01HFHn0Xp"
+  },
+  {
+   "name": "Eddie Dalton Sounds",
+   "spotifyId": "5rRUFxlFhbTHLppz2OJfiD"
+  },
+  {
+   "name": "Soul Blues Music Legends",
+   "spotifyId": "7nUSzm8y8TNleFN54nxrXp"
+  },
+  {
+   "name": "Silas Thorne Music",
+   "spotifyId": "2a2jUM5L2Or5Skv7hqmQJE"
+  },
+  {
+   "name": "SAM THE MOTIVATOR 31",
+   "spotifyId": "0W4BJRRW4IdiGbO0Z8hdd2"
+  },
+  {
+   "name": "Rootsbay",
+   "spotifyId": "4KAsMoSPnqRXSK85rTavKR"
+  },
+  {
+   "name": "Dj Night Affair",
+   "spotifyId": "11kMTAGH7wsl6xLLXc9NnK"
+  },
+  {
+   "name": "Andrea Liu",
+   "spotifyId": "4uSE6oM67pLgnZmgVAlW3f"
+  },
+  {
+   "name": "Noir Lennox",
+   "spotifyId": "3y5elpnyYP72N1Vy9yITN5"
+  },
+  {
+   "name": "GraceLight Worship",
+   "spotifyId": "74GvNaWcBEmmEMIUqYF9Ar"
+  },
+  {
+   "name": "Luv Ella",
+   "spotifyId": "0E98Uel7rhjfrFJgq9W03b"
+  },
+  {
+   "name": "Arty Ficial",
+   "spotifyId": "61VCdsoqk1ThH7YldNW1n0"
+  },
+  {
+   "name": "Além do Beat",
+   "spotifyId": "2SvSOLlHJb5xIQST7gJHse"
+  },
+  {
+   "name": "Aharon Viana",
+   "spotifyId": "0g4cJjrq9tTRRLJZH2h37f"
+  },
+  {
+   "name": "Jerlee Macedo",
+   "spotifyId": "1n7z4eks4PljNMBfUJeJmU"
+  },
+  {
+   "name": "Modern Gospel Groove",
+   "spotifyId": "0qCOrHuHDchTaK2AIJGozC"
+  },
+  {
+   "name": "Som do Altíssimo",
+   "spotifyId": "3Z0WRJRuGRb80HIYsDDO6V"
+  },
+  {
+   "name": "Samuel Batista Filho",
+   "spotifyId": "5fTHZnjQeeu1FGX326vnGA"
+  },
+  {
+   "name": "Gospel Groove",
+   "spotifyId": "7yeThbGrXztmzZmYYGmyfn"
+  },
+  {
+   "name": "Refúgio De Adoração",
+   "spotifyId": "2bNdeJqwENMJSve3BmD8ag"
+  },
+  {
+   "name": "Echo Of Grace",
+   "spotifyId": "3nJS4wkiMo0jbUSqPjF59P"
+  },
+  {
+   "name": "Neo Soul Gospel",
+   "spotifyId": "5R9lA5WTsb8cp8EK2xcGSc"
+  },
+  {
+   "name": "Harpa Groove",
+   "spotifyId": "7LS0b4Uq0smqpImi8D9cN8"
+  },
+  {
+   "name": "TRAP & BLUES",
+   "spotifyId": "31tT1vRMVbZ2A4QVeV9kPA"
+  },
+  {
+   "name": "Vitto Min",
+   "spotifyId": "6EUDTMSKJSbGYbWgoQtLUy",
+   "idOnly": true
+  },
+  {
+   "name": "Everlise",
+   "spotifyId": "1dDr570BY2Mgp53T39I5mg"
+  },
+  {
+   "name": "AFRO CODE",
+   "spotifyId": "0flEfjecresQDL9ZGyZUPx"
+  },
+  {
+   "name": "Benny Dean",
+   "spotifyId": "1tvEppnRLhFuAAm12Qimtc"
+  },
+  {
+   "name": "Kim Cross",
+   "spotifyId": "27ijgnahzsbLhg0fI2Qm2R"
+  },
+  {
+   "name": "Majdi Ghanem",
+   "spotifyId": "75nBXTxrZrLZRu5RC8jJxT"
+  },
+  {
+   "name": "REYVI",
+   "spotifyId": "3Evmzq2CwrHN8rmc63HScp"
+  },
+  {
+   "name": "DJ.ILHAM",
+   "spotifyId": "7eNj8lagbsYDPs4HBiocPc"
+  },
+  {
+   "name": "DJ EXCUSE",
+   "spotifyId": "0DgWkRsEw4laYkgmS2l6hr"
+  },
+  {
+   "name": "Russell Beckett",
+   "spotifyId": "5C3YvPxSiypfI3wGSG7Z5f"
+  },
+  {
+   "name": "SE:BASS FORCE",
+   "spotifyId": "4MA1eWVVwZIBgdp2GuePjF"
+  },
+  {
+   "name": "NOMA",
+   "spotifyId": "1bbjH7jY4NeXJqyYY5O9xj"
+  },
+  {
+   "name": "Ridge McKenna",
+   "spotifyId": "682UkGTwHe7uFvJ7ISmcqi"
+  },
+  {
+   "name": "Iwuka",
+   "spotifyId": "0Pj7Dmmp5gWVROsgJPivx0"
+  },
+  {
+   "name": "obsentum",
+   "spotifyId": "6nvUlhRYWxkSHTbuPhmKGU"
+  },
   {
    "name": "Ogień i atrament",
    "spotifyId": "12kIjgbbOl7GktRm8xpQvW"
