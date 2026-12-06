@@ -2,8 +2,196 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-05T11:36:20.787Z",
+ "updated": "2026-12-06T11:34:06.839Z",
  "artists": [
+  {
+   "name": "Peaceful Reveries",
+   "spotifyId": "4OaesPADecilvZeA7KlweE"
+  },
+  {
+   "name": "Viking Song",
+   "spotifyId": "7KThACylZRKX3Z49ra5qN5"
+  },
+  {
+   "name": "Freydisa",
+   "spotifyId": "6uBCvZ0tFgh56JRonjXael"
+  },
+  {
+   "name": "Axel Frosten",
+   "spotifyId": "0iKzsk76mY9P5lAHIGl52N"
+  },
+  {
+   "name": "Ragnar Varkul",
+   "spotifyId": "5JtORKDQ47E1rq0wbP7BVC"
+  },
+  {
+   "name": "Adelia Rucci IV",
+   "spotifyId": "4CWfLkPlBt7sx04o3Em1qJ"
+  },
+  {
+   "name": "Mortory",
+   "spotifyId": "3Wy04xN7ZUKfsawNZbZPSF"
+  },
+  {
+   "name": "Iron Edda",
+   "spotifyId": "3SxdTza1aRXC5zUWLKevBU"
+  },
+  {
+   "name": "Noxvigor",
+   "spotifyId": "7h6zFBWS2exnw4P3VV42SP"
+  },
+  {
+   "name": "Geigix",
+   "spotifyId": "5IjGhdnAygp1n77HopWUak"
+  },
+  {
+   "name": "SUNRIVA",
+   "spotifyId": "0EZ3VnaZOkGWYyYMxYdJzZ"
+  },
+  {
+   "name": "sivonmusic",
+   "spotifyId": "19RbAll9NpjjsGtRN5FNZ6"
+  },
+  {
+   "name": "FrostWolfLore Beats",
+   "spotifyId": "206xnhr3YrgI9Se4vAWSKE"
+  },
+  {
+   "name": "SEIDRA",
+   "spotifyId": "1s2IU3E7sjKm7AbPrQShjo"
+  },
+  {
+   "name": "FREYVRA",
+   "spotifyId": "3RUqWxphMLsIU2eNtwSjav"
+  },
+  {
+   "name": "Yrsa Vane",
+   "spotifyId": "4OcI4yseEII3PA0cEksI3y"
+  },
+  {
+   "name": "WOLFBOND",
+   "spotifyId": "0Vtx6AEzH48I8hHkMWewIa"
+  },
+  {
+   "name": "The Bard of Warriors",
+   "spotifyId": "7i7H15951g1t8KFhs4k3vd"
+  },
+  {
+   "name": "SKILDIR",
+   "spotifyId": "1vSgPdp5sW4XNFqMtinRRh"
+  },
+  {
+   "name": "Rune Maidens",
+   "spotifyId": "7CGOg1ofcf7HALCK13oToL"
+  },
+  {
+   "name": "Thorgan HellForge",
+   "spotifyId": "63SwVW19KqBKMethriARi6"
+  },
+  {
+   "name": "Freyvalka",
+   "spotifyId": "5IXR0GazgIBQy9GwWz6DZe"
+  },
+  {
+   "name": "NorthWake Viking Duet",
+   "spotifyId": "0vJ36MPBftVIeZa5NGxmqR"
+  },
+  {
+   "name": "Raven Voices",
+   "spotifyId": "5dGBD69GgxVHZgCy6eyh1f"
+  },
+  {
+   "name": "ANIX",
+   "spotifyId": "6A0nzkAoNHIUv082zu4lWH"
+  },
+  {
+   "name": "Soulyy",
+   "spotifyId": "4UhXb6J5C455SKrkoPem7A"
+  },
+  {
+   "name": "SOHO Blues Band",
+   "spotifyId": "3pRAhuz8fKrLHLBOwRUf80"
+  },
+  {
+   "name": "Brumaroja",
+   "spotifyId": "4W9T2NwKnvbMk8NLlphHmv"
+  },
+  {
+   "name": "Cozy Espresso",
+   "spotifyId": "5drc83AEhEYuI5H6vLkS06"
+  },
+  {
+   "name": "Onemore.",
+   "spotifyId": "42WE9opCsf2vQIHG07vtdi"
+  },
+  {
+   "name": "Rez-De-Chaussée",
+   "spotifyId": "4vvwpNmbpjJQH1a8AXtoWG"
+  },
+  {
+   "name": "COSMOS JONES",
+   "spotifyId": "7BuK574vt0dT5vnFpIobxD"
+  },
+  {
+   "name": "Sole Mare",
+   "spotifyId": "5eqP9MkizYUkOhzyOWY27z"
+  },
+  {
+   "name": "House Italiano",
+   "spotifyId": "2CzNLm30Hbg2UEqKYXWmlf"
+  },
+  {
+   "name": "Piginé",
+   "spotifyId": "0tmIOQjQ8nvTwRVmOEQ89n"
+  },
+  {
+   "name": "Real Deep",
+   "spotifyId": "3xB7le9IetxapBSpJ7bRfS"
+  },
+  {
+   "name": "Dsmt",
+   "spotifyId": "1evlQiYMcjW6hOr2PP5Yry"
+  },
+  {
+   "name": "Ganja26",
+   "spotifyId": "2uZqYsbNoVJ8lDmdt7o7wo"
+  },
+  {
+   "name": "Kaito Vale",
+   "spotifyId": "0n5b6WgS2Si4xmd9kw7sIU"
+  },
+  {
+   "name": "SLVRLAKE",
+   "spotifyId": "1BMNMSlgbWaH0EouvNLNhO"
+  },
+  {
+   "name": "Adam Miz",
+   "spotifyId": "1rPJ4LlaauOivypFZtvW8a"
+  },
+  {
+   "name": "DJ Villa Sol",
+   "spotifyId": "4b5oV2P0sy2l4e0m8Btjbo"
+  },
+  {
+   "name": "Civara",
+   "spotifyId": "0LdhAXDCCOT6VoSVR7QnR6"
+  },
+  {
+   "name": "AI IRIE FM",
+   "spotifyId": "2qz9f3dSX4f2yQF3M3VyQX"
+  },
+  {
+   "name": "Stellar K",
+   "spotifyId": "6KjkNmdKtDNNEC9oiyFCUm"
+  },
+  {
+   "name": "LOWDAY",
+   "spotifyId": "3MXP32ASD0v8mAENtzeRWR"
+  },
+  {
+   "name": "HUANI",
+   "spotifyId": "0jlkVTbap3egvG161GxTAd"
+  },
   {
    "name": "Elara James",
    "spotifyId": "2cyqcaaEct4GryKbLrHv9D"
