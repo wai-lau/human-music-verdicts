@@ -2,8 +2,424 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-06T11:34:06.839Z",
+ "updated": "2026-12-07T11:44:23.595Z",
  "artists": [
+  {
+   "name": "Magdalena Mikulska",
+   "spotifyId": "6zOoFqOYHD6TS8AlCOjq3a"
+  },
+  {
+   "name": "Dj Kinol",
+   "spotifyId": "6r0AAgYZjb1hnvmLOGtgx0"
+  },
+  {
+   "name": "Wybuchsounds",
+   "spotifyId": "1G0yh5XSPTfyxc5ENGeuTV"
+  },
+  {
+   "name": "Lekker Vibes",
+   "spotifyId": "11nsVO9lIjM92Ejv1yCcv2"
+  },
+  {
+   "name": "Jus Shalom",
+   "spotifyId": "7wou8eqx6CHCh4vFjGtTs9"
+  },
+  {
+   "name": "HORYZMOR",
+   "spotifyId": "4PgJTpmTybV1EpOAnaofiT"
+  },
+  {
+   "name": "SoundAIchemy",
+   "spotifyId": "5htzJmD4TEBHICbJbkXoIE"
+  },
+  {
+   "name": "Deepvocals",
+   "spotifyId": "0T5lxY0QxZSjtehLpb223D"
+  },
+  {
+   "name": "Jerome88musik",
+   "spotifyId": "7yD8gutRhrzUpwqEXubytY"
+  },
+  {
+   "name": "AvalYn eM",
+   "spotifyId": "2hgTFvo5aYF4VKZgtXvxxT"
+  },
+  {
+   "name": "Serce & Beat",
+   "spotifyId": "6iPqJJIeadMd0l34r5THYv"
+  },
+  {
+   "name": "DJ RhythVibe",
+   "spotifyId": "5kuNihOBXT8GOy2soYL0tS"
+  },
+  {
+   "name": "Disco Covers",
+   "spotifyId": "5pXMBpnyL7BJMsT5UziHmJ"
+  },
+  {
+   "name": "Luneta",
+   "spotifyId": "1xewcdv8E5vUeHNG2FuprX"
+  },
+  {
+   "name": "Soulcty",
+   "spotifyId": "5RhUtOzyIXjxVntKQAQiJk"
+  },
+  {
+   "name": "Elia Grau",
+   "spotifyId": "4GnLlLKEgAy5E7INsGwOp5"
+  },
+  {
+   "name": "vito trapani",
+   "spotifyId": "2RebDCr5j4goa3pr6bzUpu"
+  },
+  {
+   "name": "MarEmi2526",
+   "spotifyId": "4InjcgA8XgbR8ubXwyHtPz"
+  },
+  {
+   "name": "Julian Sprungmann",
+   "spotifyId": "1luVX0hoOm3EIjJ0kD9TtM"
+  },
+  {
+   "name": "HeimRaz",
+   "spotifyId": "14rl5l1RjmLFtqVeMKHNd6"
+  },
+  {
+   "name": "Cranleigh Books",
+   "spotifyId": "3uc7ZWHOTZpQqmkXeAtyE4"
+  },
+  {
+   "name": "Denn Rey",
+   "spotifyId": "6KA52aCQxYP4nVaHyQ7eiF"
+  },
+  {
+   "name": "AiTastic",
+   "spotifyId": "5zm2vMrtQUFFVVJowQtCq4"
+  },
+  {
+   "name": "Nereo",
+   "spotifyId": "5RsCFJ3l8kjV3ZM3z8lKZX"
+  },
+  {
+   "name": "musicmakeraidj",
+   "spotifyId": "3PBULAHAQv2HaqcIhHVqwg"
+  },
+  {
+   "name": "Reichtum Flow",
+   "spotifyId": "2UVz0akQ1P29yKBoE5IkgF"
+  },
+  {
+   "name": "VALENA",
+   "spotifyId": "7ku84l7rDu5RUw4tTdzWMF"
+  },
+  {
+   "name": "Sebastindermitis",
+   "spotifyId": "0HyeSHVEGZHRjbp8ETQhI4"
+  },
+  {
+   "name": "Yuna Sky",
+   "spotifyId": "4DamLpfUDsaV6ol0MGGPXC"
+  },
+  {
+   "name": "Sarya",
+   "spotifyId": "1oagptVqHiQFsifMLgHSt6"
+  },
+  {
+   "name": "TexasWhite",
+   "spotifyId": "6VwPgTaX2qkzjeXnOX1Lvx"
+  },
+  {
+   "name": "SignalGhost",
+   "spotifyId": "6NcMpsL0O8Hv7gisvemkWz"
+  },
+  {
+   "name": "House Duduk Music",
+   "spotifyId": "2OSfVC9uXkunghrF1laao2"
+  },
+  {
+   "name": "BearyTunes",
+   "spotifyId": "6yw8N6PdyedoyY5DnS79Lj"
+  },
+  {
+   "name": "Kano Choir",
+   "spotifyId": "2i04Yoaa4wV8J75w8aPX1G"
+  },
+  {
+   "name": "NEFERU (AFR)",
+   "spotifyId": "1BEmy5YuVh2ywronnSni9R"
+  },
+  {
+   "name": "Doing Life Today",
+   "spotifyId": "4jXauASyjJilnB6JC1FIhb"
+  },
+  {
+   "name": "Voltage vault rock 'n' roll music",
+   "spotifyId": "744ecUD5DzzdyXU4sjBOfH"
+  },
+  {
+   "name": "WarningGame",
+   "spotifyId": "02mlhnIk2sWNH7XMMFbg6L"
+  },
+  {
+   "name": "Native Echo",
+   "spotifyId": "7iKWnfTmgooSv4h1cLAoSK"
+  },
+  {
+   "name": "1950s Dream World",
+   "spotifyId": "05FU5WsJvaK8VcgrlyUtUr"
+  },
+  {
+   "name": "Joe Surcouf",
+   "spotifyId": "5CE52e9HFk7exEzg8sNLBX"
+  },
+  {
+   "name": "VelourVoix",
+   "spotifyId": "4ZzRCR31sda9jTzYsJ02jI"
+  },
+  {
+   "name": "River & Luz",
+   "spotifyId": "7K1ei89Y26rwr6YkuxneX7"
+  },
+  {
+   "name": "Un jour une Maman",
+   "spotifyId": "2kxdwJoJd8ZWBIJzOhY4GU"
+  },
+  {
+   "name": "FAYÇAL K.",
+   "spotifyId": "0lmZAReITEa37vnFD5zIfN"
+  },
+  {
+   "name": "Jean-Christophe NOCCA",
+   "spotifyId": "780d1Ibw4bOSIe9phin5IM"
+  },
+  {
+   "name": "Grangill",
+   "spotifyId": "015Uem9Vr8IFtWZJ5JcjVG"
+  },
+  {
+   "name": "Goldie Boone",
+   "spotifyId": "4vvphMdulCwf5c2dXikEcz"
+  },
+  {
+   "name": "Wilder Reed",
+   "spotifyId": "2r8nCnxq4QkR8xY44gd7Wx"
+  },
+  {
+   "name": "River Cain",
+   "spotifyId": "5xjBUO8FeCoIv3Et4Hm0jb"
+  },
+  {
+   "name": "Miss Arunee Srappalun",
+   "spotifyId": "68cq9NYoi4IAnJfwONZNzg"
+  },
+  {
+   "name": "Hallow beats",
+   "spotifyId": "2M60sGG5SBRAB8Vovn04px"
+  },
+  {
+   "name": "Veyra",
+   "spotifyId": "2Usn7OdyYx1Bsxc0qqCTzI"
+  },
+  {
+   "name": "Auravow",
+   "spotifyId": "4Zm3JqBsw6lbjO8abPkNBw"
+  },
+  {
+   "name": "Elias Void",
+   "spotifyId": "7wQSX94WgKoyohXPBOkq5V"
+  },
+  {
+   "name": "New Day Project",
+   "spotifyId": "48IRppfiQF2aW3zaVe0NHP"
+  },
+  {
+   "name": "UNHEARD MUSIC",
+   "spotifyId": "6xMZUfC01hjXACM7GdyPRs"
+  },
+  {
+   "name": "ahwang289",
+   "spotifyId": "72i3iCQUWpBivIm142eJTO"
+  },
+  {
+   "name": "PAPAONJ",
+   "spotifyId": "3YZ5qvg0h2VA93AhmV5p1p"
+  },
+  {
+   "name": "NS-NICK",
+   "spotifyId": "2sTWUrXTxIDMWT3AOwm5ix"
+  },
+  {
+   "name": "NJoinPlay",
+   "spotifyId": "2lt1nvKwTvSAT4ZEctbJ1h"
+  },
+  {
+   "name": "Q8_miix",
+   "spotifyId": "6fXwS2h9Z7IN7pvba5iqcV"
+  },
+  {
+   "name": "Vira Kemençe",
+   "spotifyId": "2JUe9yRVFgr2Kqt0PmcwzK"
+  },
+  {
+   "name": "Anatolian spirit rock cover",
+   "spotifyId": "0pP6f8Zuc768xBX1PDYk7H"
+  },
+  {
+   "name": "King Prodüksiyon",
+   "spotifyId": "0FQK88Pi923QnzSOomrL1a"
+  },
+  {
+   "name": "Anatolian Echoes",
+   "spotifyId": "4isJ7ETUjPihJ26GpgVgwp"
+  },
+  {
+   "name": "Anatolia FM",
+   "spotifyId": "7z5HJrppGpcq6C0CoWrCXj"
+  },
+  {
+   "name": "Clay Farrow",
+   "spotifyId": "3n9zVmqsvqOj6M5qc6rFG3"
+  },
+  {
+   "name": "Don dad",
+   "spotifyId": "4oMhmLDRMN0xtyIopVLoLu"
+  },
+  {
+   "name": "Late Night Blues",
+   "spotifyId": "32knMAaDijYxXXI1igPx2O"
+  },
+  {
+   "name": "The Puppet Empire",
+   "spotifyId": "3gbzgjxYzN994Rw799HL59"
+  },
+  {
+   "name": "Nattdansarn",
+   "spotifyId": "13hZmhHfvYEzkZyGXc59Wr"
+  },
+  {
+   "name": "The Silly Side",
+   "spotifyId": "2rVSVOxnvEyZRk8n7YmZLS"
+  },
+  {
+   "name": "SNUSKIG FRÖKEN",
+   "spotifyId": "78XyEJhkVlUwZkDJk3YnS3"
+  },
+  {
+   "name": "DHENYS R J",
+   "spotifyId": "6BGulzH2sZOUxSfZuizJIz"
+  },
+  {
+   "name": "Sam Smit",
+   "spotifyId": "7I9bMrUiK4Kim1wdXhkIR1"
+  },
+  {
+   "name": "EDM Deep Mixes",
+   "spotifyId": "0ptFfmiHGqWt21XkdVwWnu"
+  },
+  {
+   "name": "LadyMelody",
+   "spotifyId": "58B4vZ5BwBihioqfzzxhpS"
+  },
+  {
+   "name": "BieBieQ Lekker Beats",
+   "spotifyId": "5TOzBaz7Y20OvebmYXYOFC"
+  },
+  {
+   "name": "DJ Johnny SA",
+   "spotifyId": "5kcb9zgIl64fpbLrXpXORB"
+  },
+  {
+   "name": "ZayMiles",
+   "spotifyId": "6gNfABgKBrv1YKqEwTXXDd"
+  },
+  {
+   "name": "AUREYN",
+   "spotifyId": "2mxuHxWx7lhj8nn2Kh7yFc"
+  },
+  {
+   "name": "Abundance Frequency",
+   "spotifyId": "0HGPNpyqncDy69lAEIAdME"
+  },
+  {
+   "name": "DeepBlend",
+   "spotifyId": "11r9VU4szc0G5kiVV9Xvgw"
+  },
+  {
+   "name": "Return to Peace",
+   "spotifyId": "7LU1YGmOGXFVF9Fl3XGhb4"
+  },
+  {
+   "name": "Christian Viking Music",
+   "spotifyId": "1MT5c6mC0uyNzRqWosoxqm"
+  },
+  {
+   "name": "Josagem",
+   "spotifyId": "4NYQP9AKhpPN1Dt38Iau1h"
+  },
+  {
+   "name": "V O C A L O R A",
+   "spotifyId": "1SqvNMtQ8t4Ob0IRn225d3"
+  },
+  {
+   "name": "Kapser House",
+   "spotifyId": "0uiydrcTzKLzmNrV8KsLQg"
+  },
+  {
+   "name": "shockfactor",
+   "spotifyId": "70wROfgwbwJ1mgEgdXNVtu"
+  },
+  {
+   "name": "ZYRRA",
+   "spotifyId": "0BmCPSVDg0SYtQb0JX42Li"
+  },
+  {
+   "name": "Benbass.",
+   "spotifyId": "0us0VM3HVZVNSRZYruL6aO"
+  },
+  {
+   "name": "Snuskeliten",
+   "spotifyId": "1WiRNKpVPjxqC92npGCUSo"
+  },
+  {
+   "name": "Bare Svada",
+   "spotifyId": "5eIWoyMQ3cdxA7t4EVmSct"
+  },
+  {
+   "name": "Tjuvåsen",
+   "spotifyId": "6v6loKkxY480W0qOxo2W7U"
+  },
+  {
+   "name": "Aileen Aasland",
+   "spotifyId": "2rlAowqPYTrl8O2fVMCXva"
+  },
+  {
+   "name": "Siren Vox",
+   "spotifyId": "3iTBcCznre16UwC2T4Nbtq"
+  },
+  {
+   "name": "Lyndon Ash",
+   "spotifyId": "5KLGKW49TbdwCA7xyuc4ta"
+  },
+  {
+   "name": "County Line Glow",
+   "spotifyId": "3ShWK8xqsk3nzavuFfDffS"
+  },
+  {
+   "name": "Dj Naj",
+   "spotifyId": "5PkoSZtGi0pTWsD5Bhm2Bn"
+  },
+  {
+   "name": "Tyler Barbour",
+   "spotifyId": "7yUsB4DE6qPAs5noUjSZHi"
+  },
+  {
+   "name": "MØRTEM",
+   "spotifyId": "6ai8kPFyvhXbTPFuNp4HIm"
+  },
+  {
+   "name": "Ulrich Jannert",
+   "spotifyId": "1lu3StHbJz1S4d6sUmvgPC"
+  },
   {
    "name": "Peaceful Reveries",
    "spotifyId": "4OaesPADecilvZeA7KlweE"
