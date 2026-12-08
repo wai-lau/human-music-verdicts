@@ -1,6 +1,6 @@
 {
   "name": "Human Music verdicts",
-  "updated": "2026-12-03T07:43:36.116Z",
+  "updated": "2026-12-08T23:44:53.858Z",
   "calibrated": true,
   "artists": [
     {
@@ -14,18 +14,6 @@
       "verdict": "ai",
       "confidence": 94,
       "checked": "2026-11-21"
-    },
-    {
-      "name": "Amarasco",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-20"
-    },
-    {
-      "name": "Bass Mode",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-20"
     },
     {
       "name": "Ben Hims",
@@ -53,22 +41,10 @@
       ]
     },
     {
-      "name": "Broken Pick Theory",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-21"
-    },
-    {
       "name": "Cinek",
       "verdict": "ai",
       "confidence": 100,
       "checked": "2026-11-22"
-    },
-    {
-      "name": "Dj Towla",
-      "verdict": "ai",
-      "confidence": 88,
-      "checked": "2026-11-20"
     },
     {
       "labelName": "Enlly Blue",
@@ -90,34 +66,10 @@
       ]
     },
     {
-      "name": "Evelyn Blue",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-22"
-    },
-    {
       "name": "Exolyte",
       "verdict": "ai",
       "confidence": 90,
       "checked": "2026-12-02"
-    },
-    {
-      "name": "Farfel",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-22"
-    },
-    {
-      "name": "Kano Choir",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-22"
-    },
-    {
-      "name": "KAY VORTEX",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-22"
     },
     {
       "name": "Kimo Sounds",
@@ -145,36 +97,6 @@
       ]
     },
     {
-      "name": "Nathan Well",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-12-01"
-    },
-    {
-      "name": "Party Tunes",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-22"
-    },
-    {
-      "name": "Phonk King",
-      "verdict": "ai",
-      "confidence": 82,
-      "checked": "2026-12-02"
-    },
-    {
-      "name": "ROSSO MUSIC",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-22"
-    },
-    {
-      "name": "SENEO",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-22"
-    },
-    {
       "labelName": "The Velvet Sundown",
       "verdict": "ai",
       "confidence": 100,
@@ -194,18 +116,6 @@
       ]
     },
     {
-      "name": "UK ARYA (Duo)",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-20"
-    },
-    {
-      "name": "UK AUX",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-20"
-    },
-    {
       "labelName": "Velvet Sundown",
       "verdict": "ai",
       "confidence": 100,
@@ -223,18 +133,6 @@
         "Golden Hour",
         "The Lucid Mirage"
       ]
-    },
-    {
-      "name": "WMKR",
-      "verdict": "ai",
-      "confidence": 88,
-      "checked": "2026-11-20"
-    },
-    {
-      "name": "Zayyad",
-      "verdict": "ai",
-      "confidence": 94,
-      "checked": "2026-11-22"
     },
     {
       "name": "ZBDYZ",
