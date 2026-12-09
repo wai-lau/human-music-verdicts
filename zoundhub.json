@@ -2,8 +2,204 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-08T11:37:04.032Z",
+ "updated": "2026-12-09T11:31:32.312Z",
  "artists": [
+  {
+   "name": "SitonicSA",
+   "spotifyId": "5mwX7SfJaVF6aJkQQpCa01"
+  },
+  {
+   "name": "Ceekay Musiq",
+   "spotifyId": "6cdkg9u8yFsuAhaWxyTK9A"
+  },
+  {
+   "name": "Flowing Productions",
+   "spotifyId": "2tXSJDZSFFOiV4MItPbSVR"
+  },
+  {
+   "name": "Bushida Coffee",
+   "spotifyId": "0GXaLVecwtmmP2CFu5dAZm"
+  },
+  {
+   "name": "Soul Vybez",
+   "spotifyId": "3LMsKJZnljaHokngAdwaz6"
+  },
+  {
+   "name": "Vhonskie z",
+   "spotifyId": "3tcJgYuJnlVElGamGD8L6h"
+  },
+  {
+   "name": "Gary Beene",
+   "spotifyId": "2aykwxox0pd7nBvDiGGocK"
+  },
+  {
+   "name": "B. Devon",
+   "spotifyId": "3pDBts35JtEUrRAMnFiApA"
+  },
+  {
+   "name": "LYRICFLOW81",
+   "spotifyId": "4coHW9OnSwwWKCfWDTxC7m"
+  },
+  {
+   "name": "Franco Writes",
+   "spotifyId": "27kDBqcUJgij7p459JW4VT"
+  },
+  {
+   "name": "OfficialTaNWaMuSiC",
+   "spotifyId": "4JpFhxXwugB38nvoFOmDs9"
+  },
+  {
+   "name": "Zora Winslet",
+   "spotifyId": "5Ma3kpWLfPES32hHIeJN6b"
+  },
+  {
+   "name": "Yana Siayna",
+   "spotifyId": "5YgoFlBiWbVB6WUkgPErye"
+  },
+  {
+   "name": "Sarah Thomson Oficial",
+   "spotifyId": "1NavtUGo0VJtc3SFTGcu0K"
+  },
+  {
+   "name": "Liora Wildhart",
+   "spotifyId": "3kwhiZHu2rb1669uHE6v8z"
+  },
+  {
+   "name": "Ago Dancer",
+   "spotifyId": "3zkk1137XzAgqc7LoxdgsQ"
+  },
+  {
+   "name": "TRAN VAN THANH",
+   "spotifyId": "4VAZe6iRCuvPFX17O8D2uJ"
+  },
+  {
+   "name": "JAN RENEE VON HOFF",
+   "spotifyId": "1DfbqIuAQVrDKvzNPYCNxD"
+  },
+  {
+   "name": "edivieira",
+   "spotifyId": "31X8GTYBktwlp4fm8uMsyb"
+  },
+  {
+   "name": "PleH",
+   "spotifyId": "4bJLtPSnpqL6MUAKnsbKPk"
+  },
+  {
+   "name": "Soulman Kai",
+   "spotifyId": "3lRUrXeVEzbucOLi5k6R67"
+  },
+  {
+   "name": "Diva Luna",
+   "spotifyId": "60bPjfhIFum0bDhvmY0frN"
+  },
+  {
+   "name": "Zuchi Gog",
+   "spotifyId": "5AlIT0OX0RYKq2lV49bs0f"
+  },
+  {
+   "name": "SOI BENNETT",
+   "spotifyId": "3VknLiV37xdzcbBDs2EM5n"
+  },
+  {
+   "name": "Alvopro",
+   "spotifyId": "20YbRnYaLPiiaCdlik6Dxa"
+  },
+  {
+   "name": "Trish Baylor",
+   "spotifyId": "7poTkSchmmCGHUTrbNrVnp"
+  },
+  {
+   "name": "Spence Holt",
+   "spotifyId": "7vSAmdzmS6Wyuro75YbycC"
+  },
+  {
+   "name": "Song Foundry",
+   "spotifyId": "2XPfj714MBbcbRdr1EdI5G"
+  },
+  {
+   "name": "Zay Cruz",
+   "spotifyId": "7tNQy9gQZ8j9LhMIND4ydA"
+  },
+  {
+   "name": "LUNESA",
+   "spotifyId": "53kyL62cHoM8pRJwPshCSH"
+  },
+  {
+   "name": "ZeVoré",
+   "spotifyId": "3HeDKhRrGbkjhnI6fKQJbe"
+  },
+  {
+   "name": "AIRES BLU",
+   "spotifyId": "4Ku1baVtACNu9mlDhVWXPX"
+  },
+  {
+   "name": "Chris Hild",
+   "spotifyId": "6E9dQ1ODyhOvm4pOL3hQMT"
+  },
+  {
+   "name": "Chris Brian",
+   "spotifyId": "1qEWu3X1FxVrh2P10B7TZo"
+  },
+  {
+   "name": "Cokito Deep",
+   "spotifyId": "204dOGG0fctk51d79aqtJG"
+  },
+  {
+   "name": "Melly Silence",
+   "spotifyId": "45AG0lCnSWaLjrNAxqPDAN"
+  },
+  {
+   "name": "Elysia Vale",
+   "spotifyId": "681s0CbLj5kCTzceD5Ptpe"
+  },
+  {
+   "name": "Flor de Luz Mantras",
+   "spotifyId": "5BGnU80av9ntlqn4e1KwNd"
+  },
+  {
+   "name": "Luxury Mafia Beats",
+   "spotifyId": "3UZhhz6K4Ei4B61p4WftpZ"
+  },
+  {
+   "name": "Dj-Lunallena",
+   "spotifyId": "5CrSm5vyeHG4LHs6536Hni"
+  },
+  {
+   "name": "Øchiu3",
+   "spotifyId": "6Gre48oPYMaDT7Qtel47zU"
+  },
+  {
+   "name": "cos",
+   "spotifyId": "2QyPk9zxvLWr7DSIqj6gwo"
+  },
+  {
+   "name": "Mira Mova Music",
+   "spotifyId": "2ZH59hNAQNpWOuDkGqefTG"
+  },
+  {
+   "name": "Orvak",
+   "spotifyId": "4iegG0nKuP4TCB62ZdRyrT"
+  },
+  {
+   "name": "ZAMARI",
+   "spotifyId": "7DvDKqzP6HsfnWQq1afpwG"
+  },
+  {
+   "name": "AnthP",
+   "spotifyId": "6M1t8k64zN0nBeB1wIZNPA"
+  },
+  {
+   "name": "West Dingo",
+   "spotifyId": "6B30jOzfy4u8nu9PrcoOFa"
+  },
+  {
+   "name": "The Unhinged Lasses",
+   "spotifyId": "0KihvpGWX8KZcvblUjdeX8"
+  },
+  {
+   "name": "EL SISTERS",
+   "spotifyId": "4ioSUP3csTkOuJZgtLrWr6"
+  },
   {
    "name": "Magdalena Mikulska",
    "spotifyId": "6zOoFqOYHD6TS8AlCOjq3a"
