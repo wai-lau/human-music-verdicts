@@ -2,8 +2,400 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-09T11:31:32.312Z",
+ "updated": "2026-12-10T11:35:45.355Z",
  "artists": [
+  {
+   "name": "Black Prophecyy",
+   "spotifyId": "6eMZCOknx5ycaWU1TtiXp8"
+  },
+  {
+   "name": "FRAN SANALAR",
+   "spotifyId": "0o9Qm1tJCNmPZwmEbiiDwR"
+  },
+  {
+   "name": "Joni's Soul",
+   "spotifyId": "4fZYNAqZQHbM2QnCMsuBrB"
+  },
+  {
+   "name": "Dark Country Español",
+   "spotifyId": "33y6OmNxLBVM6bITu9ksC7"
+  },
+  {
+   "name": "Letrasquepesan",
+   "spotifyId": "3Dw4xCUWDGFcXuhRrkxeex"
+  },
+  {
+   "name": "Ricardo Bur",
+   "spotifyId": "2MC8Ete3euPOVF60H5l6qO"
+  },
+  {
+   "name": "Gospel Cielo y Fé",
+   "spotifyId": "5WauhpT8Mb4rYWzNC2iwCy"
+  },
+  {
+   "name": "Trono De Gracia",
+   "spotifyId": "5L30rZF066GGrMvWfvjjZT"
+  },
+  {
+   "name": "MUSICALIA",
+   "spotifyId": "79Hb5uMFHIHjIN40rbXUsh"
+  },
+  {
+   "name": "Milly Rusakova",
+   "spotifyId": "1ErbbuYa6ZifTfcwxKdkz9"
+  },
+  {
+   "name": "Amara Kiala",
+   "spotifyId": "5LbzIq81hA6EQ5YZyoQu3M"
+  },
+  {
+   "name": "Ríos de Adoración",
+   "spotifyId": "2n1bORoXXWHSqztZMQmN0r"
+  },
+  {
+   "name": "Remixology_Lab",
+   "spotifyId": "0gYwYdzeYFB1tgEoWT4wNa"
+  },
+  {
+   "name": "Faruk Aydın",
+   "spotifyId": "1U9ddnu5SUxHeBPFIsquil"
+  },
+  {
+   "name": "Arjen Beats",
+   "spotifyId": "3DyOa3ercD3cp7FNxfQgWB"
+  },
+  {
+   "name": "Berivan Arya",
+   "spotifyId": "26baT80D3chGgMbPUntLJK"
+  },
+  {
+   "name": "Anatolofi",
+   "spotifyId": "6xZGJNjxdiRXXc5Vr7g0ia"
+  },
+  {
+   "name": "Anatolian Soundworks",
+   "spotifyId": "7chJWsYTOZjfUhPuGDiDMs"
+  },
+  {
+   "name": "LadyBoss",
+   "spotifyId": "3YCNqYDkzncgAE6YV6ePoH"
+  },
+  {
+   "name": "Blanco Billy",
+   "spotifyId": "7L7y3NIVwQzhkw92DvXKIT"
+  },
+  {
+   "name": "MC MAMI",
+   "spotifyId": "6rIttixbFcpLlTtwwvLh15"
+  },
+  {
+   "name": "Cheekychops78",
+   "spotifyId": "7AIwgFsJv13vGPryyagGGU"
+  },
+  {
+   "name": "Boombap Cafe",
+   "spotifyId": "6hlOIO10E4jSJWnyp2JXnr"
+  },
+  {
+   "name": "room waves",
+   "spotifyId": "0Vw39nTag0T5RAP6uVT7FN"
+  },
+  {
+   "name": "Freddie Mack",
+   "spotifyId": "4WqdRFEX9ruSKfkM16UTrN"
+  },
+  {
+   "name": "Aeysa",
+   "spotifyId": "0iXGvVP4H4TRMpSo1wcgI6"
+  },
+  {
+   "name": "Renewal Soul",
+   "spotifyId": "6Rm0mZckJBezZWjY9QUpWE"
+  },
+  {
+   "name": "Dj NACZALNIK Boss",
+   "spotifyId": "2nvFKdSYflj3oJBXQax33S"
+  },
+  {
+   "name": "DAI Production",
+   "spotifyId": "3U9zZlmzLPCLjiHiSoaVDM"
+  },
+  {
+   "name": "Samotna Dusza",
+   "spotifyId": "0q3ZPAwrPIUxNpVJKK8Zp0"
+  },
+  {
+   "name": "Sawynart -czyli 600 m nad ziemią",
+   "spotifyId": "1cj3nDvN0SBR6mZYQKvV4M"
+  },
+  {
+   "name": "WIXAAI",
+   "spotifyId": "5H70iyHlbj3a49e2FkLBcd"
+  },
+  {
+   "name": "Mario76Beats",
+   "spotifyId": "0aZOZUgOCBMiVc2MDoHhtX"
+  },
+  {
+   "name": "Kamil Cesarz",
+   "spotifyId": "39fOdvl5NCSO0ZseEN7vme"
+  },
+  {
+   "name": "Klida",
+   "spotifyId": "38smMEWmv8LHEfSLX6R8E7"
+  },
+  {
+   "name": "Taneczna muzyczka",
+   "spotifyId": "2wAH5jbwv6RSQm2TlsvZ26"
+  },
+  {
+   "name": "Dobry Rytm",
+   "spotifyId": "0DvaKWPwQvxx4ctYmL30lH"
+  },
+  {
+   "name": "KwiaateK",
+   "spotifyId": "5XpsBWeREYIONEDmiZsD7G"
+  },
+  {
+   "name": "Amorex",
+   "spotifyId": "7oT21quHQ0p3PBMc33RqIh"
+  },
+  {
+   "name": "PZG Records",
+   "spotifyId": "4kqHabMFuBAIRpxVoo93n5"
+  },
+  {
+   "name": "Aeriva",
+   "spotifyId": "3KITOR6kLH1WKFlfMWiSjq"
+  },
+  {
+   "name": "OSAJA Music",
+   "spotifyId": "0Fq9yZv5J0axu5EbGRdGYM"
+  },
+  {
+   "name": "BassGarage",
+   "spotifyId": "3z9NMexcRVQ4tPYe6HIeAl"
+  },
+  {
+   "name": "Muzyczna Przygoda",
+   "spotifyId": "7sfsqJ78A2XQCosnDBBWTr"
+  },
+  {
+   "name": "HailaMusicPL",
+   "spotifyId": "7Jw7WvaLQFzIN70XRHBWY5"
+  },
+  {
+   "name": "Nowe Nuty",
+   "spotifyId": "3eLEMfPgcfNQHVNfPANiuN"
+  },
+  {
+   "name": "DJ KAIFAR",
+   "spotifyId": "05uVxVtuGdkK4SxqqN0vdH"
+  },
+  {
+   "name": "DżoanaWwl",
+   "spotifyId": "4YdHowVcDbAg9wn27mYql2"
+  },
+  {
+   "name": "Lumiano",
+   "spotifyId": "6fWcC6x08uc4ZD52K09dbw"
+  },
+  {
+   "name": "ORGAVSM",
+   "spotifyId": "1DIr3XemqirZcoKV5gVyc9"
+  },
+  {
+   "name": "Megazvers",
+   "spotifyId": "76GbnvwzyyFkZkOOVgBwZl"
+  },
+  {
+   "name": "EDBU",
+   "spotifyId": "5JuO6Up0gkXMgGQp9HttyI"
+  },
+  {
+   "name": "JFL_BEAT",
+   "spotifyId": "6klmBXpcTnH1Pvzl9X59qo"
+  },
+  {
+   "name": "Proyecto Alizé",
+   "spotifyId": "0l9cqNj9WI80KwegWVZxMd"
+  },
+  {
+   "name": "ZenTide",
+   "spotifyId": "1GJfsuYlUDsZgJ4oirg779"
+  },
+  {
+   "name": "Shawn & Brick",
+   "spotifyId": "5ZoIRvBZeyIcKBWJyjnUqq"
+  },
+  {
+   "name": "Vera Low",
+   "spotifyId": "4eGQq8ZlYjMuSbottm4XWZ"
+  },
+  {
+   "name": "Mr. Mellow",
+   "spotifyId": "5YKxKYs51JLhmKtoT3TZa0"
+  },
+  {
+   "name": "Alonso",
+   "spotifyId": "6oFtI8diEU5OTWCVuQ63fk"
+  },
+  {
+   "name": "Andarnio dj",
+   "spotifyId": "5soSqlhJcOSSepRKJJajjX"
+  },
+  {
+   "name": "Dj Ozzi Hawk",
+   "spotifyId": "0x8ObBtiJpnJLGMVJHvJSX"
+  },
+  {
+   "name": "Melinda Loving",
+   "spotifyId": "4R7U9yNij3kdYfExOjRxo9"
+  },
+  {
+   "name": "Dj Rufus",
+   "spotifyId": "5lCjMeGGVnyJB1o3l7vxKb"
+  },
+  {
+   "name": "DJ Moggero",
+   "spotifyId": "28LcfAl8bckzLwHjvzta4C"
+  },
+  {
+   "name": "Louise Master Beats",
+   "spotifyId": "4PGTc7f1MWEizkPyeEbEfT"
+  },
+  {
+   "name": "DIDO UZ",
+   "spotifyId": "3H2TgCAXvxYYl5KmAbfTMl"
+  },
+  {
+   "name": "Seth pacaanas",
+   "spotifyId": "5tYvQKNCvnsw8lnEX01mPN"
+  },
+  {
+   "name": "Zin In De Zomer Amsterdam",
+   "spotifyId": "7nsk6P3i8bMOqOFM7VOHLh"
+  },
+  {
+   "name": "J. Cane",
+   "spotifyId": "1837EL13rcre7Mqtamgq1q"
+  },
+  {
+   "name": "BROVER",
+   "spotifyId": "53do7QafxYj3NjY8TPJlYo"
+  },
+  {
+   "name": "Sounds of Voss' Life",
+   "spotifyId": "2rVKMbNqCvo9I6FwRSa6px"
+  },
+  {
+   "name": "Jenny Jacksville",
+   "spotifyId": "6vixnFWAFVcpjTl59T1RIa"
+  },
+  {
+   "name": "Silas West",
+   "spotifyId": "7Mza9YVtngFcnE2xLZdZun"
+  },
+  {
+   "name": "KNUCKLE MOB",
+   "spotifyId": "23zngUFCmSlTxz5FKV3Ur8"
+  },
+  {
+   "name": "Grace Lawrence",
+   "spotifyId": "5IEi77CQxWjf9k6RuIDtF1"
+  },
+  {
+   "name": "Moses Graham",
+   "spotifyId": "5UY2aqvd3raQfHH6s4K0Yd"
+  },
+  {
+   "name": "Jaxson Colt",
+   "spotifyId": "6DxBPE26luAfCDPMEjnP3z"
+  },
+  {
+   "name": "4 Gallows",
+   "spotifyId": "4GCbeygxsLcUT6eFf1Ba1X"
+  },
+  {
+   "name": "Arthur Grey",
+   "spotifyId": "7lXoU5aBGBIfNSzl6oFmuu"
+  },
+  {
+   "name": "Freydisa",
+   "spotifyId": "1PpSTTXotyMhbTzrY0rZRm"
+  },
+  {
+   "name": "Sweeq",
+   "spotifyId": "3GihyrNgFpQ3QQfRmi5cdm"
+  },
+  {
+   "name": "Taoko",
+   "spotifyId": "7dkJONzONaDIWLnASqITcK"
+  },
+  {
+   "name": "Nimi",
+   "spotifyId": "5AiYduwGfbe7VhD32CDWgc"
+  },
+  {
+   "name": "Kayroz",
+   "spotifyId": "55Gl3X5JOwhowR2YGQtuTo"
+  },
+  {
+   "name": "Outoufils 1er",
+   "spotifyId": "4lpEuARObyveNkykArBpTB"
+  },
+  {
+   "name": "Soul of Afrika",
+   "spotifyId": "0ipojw6q0IG1VS9FpqiIwd"
+  },
+  {
+   "name": "Afro Soul Music",
+   "spotifyId": "3cJThBpkvQ8AbUnZnXhKdg"
+  },
+  {
+   "name": "detodosound",
+   "spotifyId": "7H9egkATFQsC89mPUrRRpx"
+  },
+  {
+   "name": "EJ Smith",
+   "spotifyId": "3g8k0PsRAIsEI4sIUmKoFx"
+  },
+  {
+   "name": "Eryn Johns",
+   "spotifyId": "0YG8K0MgldDh2Fyz7roTyL"
+  },
+  {
+   "name": "50k Lil Austin",
+   "spotifyId": "6acJSDghGM75UT61VUIyIR"
+  },
+  {
+   "name": "Old Tennessee Country",
+   "spotifyId": "62zCAYIV2B3sYLjfWgPTNX"
+  },
+  {
+   "name": "DJTEXX",
+   "spotifyId": "39ISa9LfAzeiH2FWsGZN1v"
+  },
+  {
+   "name": "Midnattsson",
+   "spotifyId": "0k3DEFYS5vmDYOAoJv1uxp"
+  },
+  {
+   "name": "Goji Georgie",
+   "spotifyId": "0mY93TwquAvEjUZOPbVSlg"
+  },
+  {
+   "name": "Dreams by Hanna",
+   "spotifyId": "0N8GP3bJFvI2iSCAk24hVN"
+  },
+  {
+   "name": "GCR ANIME MUSIC CREATOR",
+   "spotifyId": "0o851hOELT0Uive06YP7NO"
+  },
+  {
+   "name": "Mythostitan",
+   "spotifyId": "7y9cXWZPxnEVgHs8ruRTxm"
+  },
   {
    "name": "SitonicSA",
    "spotifyId": "5mwX7SfJaVF6aJkQQpCa01"
