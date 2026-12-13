@@ -2,8 +2,190 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-12T11:31:55.240Z",
+ "updated": "2026-12-13T11:32:43.115Z",
  "artists": [
+  {
+   "name": "VincH Music",
+   "spotifyId": "2ZqkmtlsPVVwaQ04UfbrfK"
+  },
+  {
+   "name": "Isauro Tapar",
+   "spotifyId": "7BNh0U3q0b8bmQ8rXpIDSb"
+  },
+  {
+   "name": "ECHOES LOUNGE",
+   "spotifyId": "49TRC4pWM9kBNwaa1QdvlF"
+  },
+  {
+   "name": "Noxeturne",
+   "spotifyId": "7Hwe9DUIyc3RMrUyr2DZpA"
+  },
+  {
+   "name": "DeepFlash",
+   "spotifyId": "6eTUOjykdL6hi5V7rhqED6"
+  },
+  {
+   "name": "Mire Cinta",
+   "spotifyId": "5DheirIJtOb9w2iBBXjXWJ"
+  },
+  {
+   "name": "Las mine",
+   "spotifyId": "5jVDfh6Dly0Ne5FAdoYW8Z"
+  },
+  {
+   "name": "Harmony Club",
+   "spotifyId": "1NcnNfRsFzTlFtT2ERro2r"
+  },
+  {
+   "name": "Jimmie Huntley Music",
+   "spotifyId": "31VfaBJk6gP976FgCyj04S"
+  },
+  {
+   "name": "Vetkryt Musiek",
+   "spotifyId": "5nKQZcRHLbpa5YPVdOjfWA"
+  },
+  {
+   "name": "Afrikaner Binne My",
+   "spotifyId": "5NPDqlCykPeJuHfYHxjaGQ"
+  },
+  {
+   "name": "Stroomlyn",
+   "spotifyId": "4c6BPgbtuTveAybf4XD4Oi"
+  },
+  {
+   "name": "KiefBeats",
+   "spotifyId": "5cw89JXId7oxlPwB312CMD"
+  },
+  {
+   "name": "Triz pro",
+   "spotifyId": "3hnixG22XiGI9xue2MjgW3"
+  },
+  {
+   "name": "Tito Glane",
+   "spotifyId": "3cD7mKNsqT0VSx8u0IeCBf"
+  },
+  {
+   "name": "Yu Menglong",
+   "spotifyId": "6LDwAVEX7OJwxabAtw1l6P"
+  },
+  {
+   "name": "K-COVERS",
+   "spotifyId": "6Xcfu0MiedFOzvgCXEQlxP"
+  },
+  {
+   "name": "Velour Rhythm Room",
+   "spotifyId": "2HIpjcdTqZNMt9ioPdXzZV"
+  },
+  {
+   "name": "ANAME",
+   "spotifyId": "2NPhtTbCgfIFUx5R5pgghB"
+  },
+  {
+   "name": "Ирина Завадская",
+   "spotifyId": "6NaxKMPkD2rFlWhijbTFJj"
+  },
+  {
+   "name": "Hatti Music",
+   "spotifyId": "4slULT0TQ6StcU11oF1g05"
+  },
+  {
+   "name": "Sonsuz Ritim",
+   "spotifyId": "5DGZo7bJVCTiTcT8FTaPC8"
+  },
+  {
+   "name": "senkusolurgidersin",
+   "spotifyId": "3xTIvC5lImZ3jYVCy7coKu"
+  },
+  {
+   "name": "Pretty soul",
+   "spotifyId": "6D9KyB9CAxuhEjjyKetyi6"
+  },
+  {
+   "name": "Zialyi",
+   "spotifyId": "4ppfl4ywzxIOQh1Inj8E69"
+  },
+  {
+   "name": "LunoJames",
+   "spotifyId": "2TlO9QK53B0GzCydasyNAb"
+  },
+  {
+   "name": "Mood Switch",
+   "spotifyId": "5X6DCTvRm58C2O2e0RGvPi"
+  },
+  {
+   "name": "CharFutur",
+   "spotifyId": "3KPuliyl5oZPs1hPWrJTDp",
+   "idOnly": true
+  },
+  {
+   "name": "Mateo Sol & Luna Mar",
+   "spotifyId": "1noxXWK7hAQNjJmqQAvduk"
+  },
+  {
+   "name": "DJ Power",
+   "spotifyId": "4m5BhCnM82yvSqL0k6J2Hl",
+   "idOnly": true
+  },
+  {
+   "name": "TÆRS",
+   "spotifyId": "2PzOGS8mKS61ZBlDaEEe6t"
+  },
+  {
+   "name": "freddew",
+   "spotifyId": "7pvIDdD0RPaf3UnIkMxbus"
+  },
+  {
+   "name": "Dj ai paul",
+   "spotifyId": "1OruV4s0EMGWOhrwCu929T"
+  },
+  {
+   "name": "Bucket Hat Jax",
+   "spotifyId": "4TZ1TsOWqM5ggNWht7agSj"
+  },
+  {
+   "name": "MARVEN GER",
+   "spotifyId": "6FSKTxnjrWVFpxDUGJeL0C"
+  },
+  {
+   "name": "OxYy",
+   "spotifyId": "2wMZy9khGBhIvNRdkpK1wa"
+  },
+  {
+   "name": "HazyHero",
+   "spotifyId": "0b1nIWvxtjb7eqO9C17G5P"
+  },
+  {
+   "name": "SoftGrainMusic",
+   "spotifyId": "4YrI3FO33nROYsNYnXOnfn"
+  },
+  {
+   "name": "Gold Megafon",
+   "spotifyId": "4BLZQPIkXiM1LHA1JfKsmB"
+  },
+  {
+   "name": "AFRYM (FR)",
+   "spotifyId": "6VWK8qCkqLuPbcTdOo5vtR"
+  },
+  {
+   "name": "EMMA JAZZ",
+   "spotifyId": "2b6CDOdb50rxrW60IO9xs4"
+  },
+  {
+   "name": "Enzo Grant",
+   "spotifyId": "7dGRXrkOyV7NPWYvolRb73"
+  },
+  {
+   "name": "Nelly Dash",
+   "spotifyId": "0X5OxNRtaPjHIwGJG1fTAm"
+  },
+  {
+   "name": "Lyonisus",
+   "spotifyId": "0GKhleSKgEJkZGwnA6i46Z"
+  },
+  {
+   "name": "Nina Sartori",
+   "spotifyId": "34aa7oIhGEDZRiIN5EELVq"
+  },
   {
    "name": "Black Prophecyy",
    "spotifyId": "6eMZCOknx5ycaWU1TtiXp8"
@@ -12465,7 +12647,7 @@
    "spotifyId": "0q5CwgnWWHhmE44QWAnrY6"
   },
   {
-   "name": "‌‌Hush不乖",
+   "name": "Hush不乖",
    "spotifyId": "2zZsQJNvKZHNWATLLlkqs0"
   },
   {
