@@ -2,8 +2,224 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-13T11:32:43.115Z",
+ "updated": "2026-12-14T11:30:46.805Z",
  "artists": [
+  {
+   "name": "ksu4000",
+   "spotifyId": "3Li2IPeLtdcBJyM2kK9ON0"
+  },
+  {
+   "name": "the one dream",
+   "spotifyId": "7pA8CvHvhu8jY0ifs5N7y4"
+  },
+  {
+   "name": "Rooted In Christ Music",
+   "spotifyId": "3fl0jgLpQFFIwTiqRbcTX8"
+  },
+  {
+   "name": "DJMIAMI",
+   "spotifyId": "4YTEehGDM1S7pSCWvPzKdC"
+  },
+  {
+   "name": "Kunau Vibes",
+   "spotifyId": "7n5FOWc15fE2UACJkWMqqp"
+  },
+  {
+   "name": "Karma Paul",
+   "spotifyId": "1oQE0YD81WC2ESn6S77Nz7"
+  },
+  {
+   "name": "Song Writer's Playbook",
+   "spotifyId": "017d4VdlEMDMdHo4GiVjp8"
+  },
+  {
+   "name": "Echo Iyah",
+   "spotifyId": "5oLz85LKxWcIVGcNUzfayO"
+  },
+  {
+   "name": "Sacred Word Worship",
+   "spotifyId": "0Wzj5tqEjP21ZcUXyYe85p"
+  },
+  {
+   "name": "Ruthless Rhymes",
+   "spotifyId": "2VWt03LwReluLHjGDhphaE"
+  },
+  {
+   "name": "CRISTISIGHETE",
+   "spotifyId": "79pgDuJ8PUv42nMeZNcppU"
+  },
+  {
+   "name": "Amoree Crakes",
+   "spotifyId": "4hZ7H8H78y4i9iLEyNpaJQ"
+  },
+  {
+   "name": "AFTER THE FALLS",
+   "spotifyId": "2btOzgvEWmq2FdF1shhSs8"
+  },
+  {
+   "name": "Fab2M",
+   "spotifyId": "4qFLVsyVocW0QnCRzop4nC"
+  },
+  {
+   "name": "DJ-Funk-Deluxe",
+   "spotifyId": "7BBDYAT7iUWjHPBiWeX2ri"
+  },
+  {
+   "name": "ALEX MAK 1980",
+   "spotifyId": "3T1SAPuPjODr1XaQM1vJNZ"
+  },
+  {
+   "name": "ShivMusic",
+   "spotifyId": "6dkH6aULDxxTlmcBrfIHIq"
+  },
+  {
+   "name": "SteveLeBarbu",
+   "spotifyId": "5dByGRKM98jlTApfIUhhkW"
+  },
+  {
+   "name": "Violent Doll",
+   "spotifyId": "0zX8uyfJNzonNxGshPw5yu"
+  },
+  {
+   "name": "DEIV V",
+   "spotifyId": "2bLSiJTHX3WrVRS1YJThXk"
+  },
+  {
+   "name": "CROODEK FOLK",
+   "spotifyId": "3rVubBomWN668MZi175bJ9"
+  },
+  {
+   "name": "Zentar",
+   "spotifyId": "7tdpleov316MKt1KR2n14H"
+  },
+  {
+   "name": "Bryan Mescal",
+   "spotifyId": "3ARKvv27FuHq8v2rfuuH12"
+  },
+  {
+   "name": "Nyvor",
+   "spotifyId": "0SyOnFXHlCmIVlFmKzeGG0"
+  },
+  {
+   "name": "Esencia Viva Music",
+   "spotifyId": "0QFRWUiIoTaR2g1ucy7vq7"
+  },
+  {
+   "name": "ANKHØR MUSIC",
+   "spotifyId": "3i4V6WVx0EVr0oae0UHdDv"
+  },
+  {
+   "name": "Anabel310578",
+   "spotifyId": "5y9K9BPwdlTgCSgpWrvCJ2"
+  },
+  {
+   "name": "Mateo Cuerdas",
+   "spotifyId": "4RWe9Szs2OjMIdOzi631ml"
+  },
+  {
+   "name": "JOBBYDJ",
+   "spotifyId": "0zfpM0fvxUYOtE46hS0Ivz"
+  },
+  {
+   "name": "Zeroworry Music",
+   "spotifyId": "5MKnpGXfo1jQYsppawLyUL"
+  },
+  {
+   "name": "Ritmo Covers",
+   "spotifyId": "7F3zlENZE0A6rKBJ4Zhvtn"
+  },
+  {
+   "name": "dnny.",
+   "spotifyId": "2HJW3ceD1Cu7G2TcXfrhwG"
+  },
+  {
+   "name": "Borix M",
+   "spotifyId": "7klHnxnNU4MXlFDOzRzzEo"
+  },
+  {
+   "name": "CKRIS G",
+   "spotifyId": "7Hvt6BLDuqdloLXqOwbBrY"
+  },
+  {
+   "name": "Ben Milestone",
+   "spotifyId": "1fLgE2yRBoyAVEJ6UY9hKJ"
+  },
+  {
+   "name": "Skosy",
+   "spotifyId": "4m2Pd3dSU7oLJPR5iUG6F8"
+  },
+  {
+   "name": "Hola Soy Ac",
+   "spotifyId": "2WnVZwgekhTKZoIxgFny8z"
+  },
+  {
+   "name": "DJ JYVY",
+   "spotifyId": "04B75txJsFB27F5gTCj5wJ"
+  },
+  {
+   "name": "F-MANE",
+   "spotifyId": "44gViEAVvq9ym5Y9TQiSw4"
+  },
+  {
+   "name": "Rubber Ducks Revolt",
+   "spotifyId": "4K6VskLZvRPm2WZ8Ju7VEz"
+  },
+  {
+   "name": "AlfreedomMusic",
+   "spotifyId": "3IKJoq1ScJcNtRwi2SekoS"
+  },
+  {
+   "name": "Jota Grego Music",
+   "spotifyId": "1PARhNCXhx93hEEgsQdUUl"
+  },
+  {
+   "name": "Jpretrick",
+   "spotifyId": "06KLguMZMjvCUZvaeKZoeC"
+  },
+  {
+   "name": "La Fábrica Del Flamenco",
+   "spotifyId": "4FSxHPPJwjqKkuRf7pbB8b"
+  },
+  {
+   "name": "El Rancherito Leodan",
+   "spotifyId": "4IYQ0UWAr86LoPOH68wq6G"
+  },
+  {
+   "name": "Ac Radio Show",
+   "spotifyId": "0vXl8X08nJEGmcHX8jj3aP"
+  },
+  {
+   "name": "Maurizio Bucalo",
+   "spotifyId": "3M5C2pnUXTI9arOVdXKYaL"
+  },
+  {
+   "name": "Luchi dj",
+   "spotifyId": "0L56qnaMf79gi1hFFcwhW7"
+  },
+  {
+   "name": "SoyCanallita",
+   "spotifyId": "5SprtWxvqNRs9Qxy5s3GYQ"
+  },
+  {
+   "name": "JLO el romantico",
+   "spotifyId": "154EjCOSs1HlVDmHDvfI2t"
+  },
+  {
+   "name": "ESSE81",
+   "spotifyId": "0vl1RZoXxfT0WBTu0XLbWK"
+  },
+  {
+   "name": "Jara_nox",
+   "spotifyId": "0kLRThHL6uSbmGwEarlsKy"
+  },
+  {
+   "name": "Rynva",
+   "spotifyId": "0Um7pcFDku2VNShSlfxy1B"
+  },
+  {
+   "name": "Colter Wulf",
+   "spotifyId": "2BDkcO2E0W0in1q4aiDKvp"
+  },
   {
    "name": "VincH Music",
    "spotifyId": "2ZqkmtlsPVVwaQ04UfbrfK"
