@@ -2,8 +2,96 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-15T11:31:19.331Z",
+ "updated": "2026-12-16T11:35:29.487Z",
  "artists": [
+  {
+   "name": "Don Cropper",
+   "spotifyId": "3iVuQ6C421FdAwS8GSMw0R"
+  },
+  {
+   "name": "DROP RITUAL",
+   "spotifyId": "6n65JqbEhjdhF6olYSg7nD"
+  },
+  {
+   "name": "Stomp Creek",
+   "spotifyId": "0HcX4N1mAh6NkG8VGMRZvp"
+  },
+  {
+   "name": "RearVuez",
+   "spotifyId": "6riF8gm6qimkbNh6TVgoEW"
+  },
+  {
+   "name": "Late Night Syntax",
+   "spotifyId": "19trN6HahdwIDhCufeFHYa"
+  },
+  {
+   "name": "T—mic",
+   "spotifyId": "7Egaj7e3k2ARiq4O535vzD"
+  },
+  {
+   "name": "RightRoadWay",
+   "spotifyId": "4QjAxFGGmmVROl7XPqkxgx"
+  },
+  {
+   "name": "Bad Motion",
+   "spotifyId": "585YbIpkKm7mDUKM0eXW0v"
+  },
+  {
+   "name": "Dailg",
+   "spotifyId": "2g63XxVIm2NJ3aDLfOJoQ0"
+  },
+  {
+   "name": "Moondust",
+   "spotifyId": "4ZAELniSG7LzvvXCYhXUXg"
+  },
+  {
+   "name": "ANAXYS",
+   "spotifyId": "3FBkS3vlUQvFjjuZ8wkKMA"
+  },
+  {
+   "name": "Outlaw Assembly",
+   "spotifyId": "026BKU065PHgIcssHj1zCF"
+  },
+  {
+   "name": "Tune Alone",
+   "spotifyId": "5dBU1QdG1yXny4CkbiJwKV"
+  },
+  {
+   "name": "Neural Loop",
+   "spotifyId": "7G8Olne6Z6zg1E8pJ96fYC"
+  },
+  {
+   "name": "Vireya Vindetta",
+   "spotifyId": "3us2o3pHsoh2YoxlbEGEJH"
+  },
+  {
+   "name": "ZeroOneZero",
+   "spotifyId": "7ow7XbY7nHt1mTpKrg06gs"
+  },
+  {
+   "name": "Big Guy Little Tractor",
+   "spotifyId": "1ZWgph0qzBdNMMtG3FsGg8"
+  },
+  {
+   "name": "BlessedBulls",
+   "spotifyId": "3lfa03Ri2hq4oLj8tNxw22"
+  },
+  {
+   "name": "Gillett Project",
+   "spotifyId": "0f6iEMUyWkfaeWPMTd4Bfd"
+  },
+  {
+   "name": "CYB3R1K",
+   "spotifyId": "3vs9xGOkQ19tqbs6jZpuIf"
+  },
+  {
+   "name": "Artificial intelligence",
+   "spotifyId": "2enO6HjUtShRavmRhofmst"
+  },
+  {
+   "name": "Synthesize",
+   "spotifyId": "6YpvK3zetqEto1N1lNmkO9"
+  },
   {
    "name": "Bo Bubba",
    "spotifyId": "3yhYGA7nN3JBzcQ9mUYseC"
