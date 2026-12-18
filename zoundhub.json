@@ -2,8 +2,393 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-17T11:32:18.767Z",
+ "updated": "2026-12-18T11:30:18.467Z",
  "artists": [
+  {
+   "name": "Rather Not",
+   "spotifyId": "3uxlphyr5ZazrK53ZhlTK2"
+  },
+  {
+   "name": "JoMoove",
+   "spotifyId": "1vHX7GiJM7FgwRPjWPyLP6"
+  },
+  {
+   "name": "Cliff Myers",
+   "spotifyId": "3ZjwjbI6lnEgW8QLtOJgrz"
+  },
+  {
+   "name": "Valkyrija",
+   "spotifyId": "6vcwbEZF6t2JMuaikJjdM9"
+  },
+  {
+   "name": "Dj George",
+   "spotifyId": "0BQQGmZfLG4bgofI3UKVkD"
+  },
+  {
+   "name": "Adlen",
+   "spotifyId": "25QQeIirukEbhdwupWJjHC"
+  },
+  {
+   "name": "Kiron Ingram",
+   "spotifyId": "0mZRnmSOz4stg18mpmW3Jx"
+  },
+  {
+   "name": "Jase Colton",
+   "spotifyId": "3wg5hFucz67FPjC880Q7I6"
+  },
+  {
+   "name": "Arti Attraction",
+   "spotifyId": "6NWv5cXiPhHQnCn28RXQON"
+  },
+  {
+   "name": "OXOVIBEZ",
+   "spotifyId": "5kjIrtO1GvPgQm5q0NLkFq"
+  },
+  {
+   "name": "9DISTAL",
+   "spotifyId": "4Iojxh2bBVJxvmiWqFOkmI"
+  },
+  {
+   "name": "Teddy konickson",
+   "spotifyId": "6hzpvriOqTQB3MyJ2xgAnm"
+  },
+  {
+   "name": "Devika",
+   "spotifyId": "5ZGxBKD32DLYq6i3PEx4dx"
+  },
+  {
+   "name": "KeyWest",
+   "spotifyId": "1gADgobqMmF0kWsVNHyuQF"
+  },
+  {
+   "name": "CatDJT",
+   "spotifyId": "7dkfsrpbsUnPqFezqyc4qW"
+  },
+  {
+   "name": "Mike Keys Music",
+   "spotifyId": "5361ZVG3Y264Y97gHDfALu"
+  },
+  {
+   "name": "Pop and Petty",
+   "spotifyId": "1hC8IqEhidCjkfHlgjBDl3"
+  },
+  {
+   "name": "Choir Of Afrika",
+   "spotifyId": "4rW4kiO1M26yWMBGsNAJ8k"
+  },
+  {
+   "name": "Mauro Master dj",
+   "spotifyId": "7ecH70F0Hr1ilHXU2UDIf2"
+  },
+  {
+   "name": "MJNIA",
+   "spotifyId": "1xyIXUTWTmXAH7kFQrYPNh"
+  },
+  {
+   "name": "Andrea Mnemonic",
+   "spotifyId": "4I23IbPI4EE4yTx5BYN3UH"
+  },
+  {
+   "name": "Micah Greyson",
+   "spotifyId": "6G5mAfOEMSbczpJbr4rUQo"
+  },
+  {
+   "name": "Dj-örg",
+   "spotifyId": "2GIAcCtyfdEQixAtXBrlaX"
+  },
+  {
+   "name": "Kaelvar Ironvoice",
+   "spotifyId": "0uIKTgQS3IZ7JqHYYNgPva"
+  },
+  {
+   "name": "Florian Seitle",
+   "spotifyId": "2ZBNhzyd5Umbl6ANOKGCMu"
+  },
+  {
+   "name": "Cherry's Station",
+   "spotifyId": "3zv64AkKyIpkNotysKpUM2"
+  },
+  {
+   "name": "Betty Sloane",
+   "spotifyId": "5ZKrNNYnAXmgd5ZqdoYewh"
+  },
+  {
+   "name": "Joe Azul",
+   "spotifyId": "4lcW5xcCKyaJkZ6muBAko1"
+  },
+  {
+   "name": "SuspeKt919",
+   "spotifyId": "3zvEsdbAvMtV4ywR3h8uF8"
+  },
+  {
+   "name": "ALBRT Albert Palkowsky",
+   "spotifyId": "6OuKzycdKakKBpqlZpSgxx"
+  },
+  {
+   "name": "VXNVNM Records",
+   "spotifyId": "5Yjqt40kkgUMIHvJyG1bjl"
+  },
+  {
+   "name": "Dj_Tk",
+   "spotifyId": "0qK18yq19xXx4tytKjLRgt"
+  },
+  {
+   "name": "IFIMA DJ",
+   "spotifyId": "7oloZOlFctIpneBkxuf9vV"
+  },
+  {
+   "name": "FNKY JXON",
+   "spotifyId": "2TmXu8gYNnF30SOSiEzZHa"
+  },
+  {
+   "name": "Easton Raye",
+   "spotifyId": "3CMYBoZ3RomhoR7PaZJ1H5"
+  },
+  {
+   "name": "Sardak Agarson",
+   "spotifyId": "4GCdbXMTCo3i0eGEP3YWqA"
+  },
+  {
+   "name": "MICHAEL JOSHUA",
+   "spotifyId": "4j2UrZIzHmbvN17tDC5HvD"
+  },
+  {
+   "name": "Joy26",
+   "spotifyId": "48j7TWvcIIPLr72WHAJpn4"
+  },
+  {
+   "name": "Nyxty",
+   "spotifyId": "4HXg6xdoTJmjqYXnFNB18W"
+  },
+  {
+   "name": "GUSEYNOV",
+   "spotifyId": "1HWKT6udpLf4BqMYmGwrIS"
+  },
+  {
+   "name": "UBISPHR",
+   "spotifyId": "0kHN4HYh4R7iHWpAauv6Rb"
+  },
+  {
+   "name": "LEONIDAS",
+   "spotifyId": "2heISG1d9Y7DSg6elZCz3z"
+  },
+  {
+   "name": "Wrello Holt",
+   "spotifyId": "2rI2U5Qn8ZCAIHuSuXBnNI"
+  },
+  {
+   "name": "Southern Comfort",
+   "spotifyId": "336BHIW4zQXqQItyEQUBb8"
+  },
+  {
+   "name": "Yesterday's Whiskey",
+   "spotifyId": "6GlQBBiR7EW4GWGhH26ZiC"
+  },
+  {
+   "name": "FERKØ",
+   "spotifyId": "7JAVjr86ToYNmtjKKwrkcz"
+  },
+  {
+   "name": "Dj_Biohazard",
+   "spotifyId": "632TjL0IKFg00qiQDerT7s"
+  },
+  {
+   "name": "Mona Stelli",
+   "spotifyId": "34XUr2dSrEYRCOYy4235vE"
+  },
+  {
+   "name": "Buck & Roe",
+   "spotifyId": "3y7MLpkYa3KYvPQy4AA5YJ"
+  },
+  {
+   "name": "Love Joker",
+   "spotifyId": "61J23PmH4rd7Vz7QkCtWSY"
+  },
+  {
+   "name": "SAYLEX",
+   "spotifyId": "2mDSCaazeG5BFg2XeHU0XU"
+  },
+  {
+   "name": "JXL",
+   "spotifyId": "5ZWgFG7ec8Wp3ohPyibuGQ"
+  },
+  {
+   "name": "DOM VITALI",
+   "spotifyId": "1IqLT0XszXFfwzTCfhSuhh"
+  },
+  {
+   "name": "ROXZILLA MARSHAN RECORDINGS",
+   "spotifyId": "4UvJG98eGhib17kjUbheb1"
+  },
+  {
+   "name": "Alain Gibs",
+   "spotifyId": "3dYU8TEYI6CsIcLrHHzZXP"
+  },
+  {
+   "name": "Protest Poet",
+   "spotifyId": "5xSPVjXDHMvG7KAyl4zDdu"
+  },
+  {
+   "name": "Jany Moz",
+   "spotifyId": "5OT5tH6UM4AU0H3qeiTTva"
+  },
+  {
+   "name": "Maya Nova",
+   "spotifyId": "2GBfRRuA6mTWyDWieyHnlS"
+  },
+  {
+   "name": "DJ19T",
+   "spotifyId": "0jwqIy2pCVbQ2ViblVcMAq"
+  },
+  {
+   "name": "Valentino LaRoxx",
+   "spotifyId": "5AUNslP8ZJqXs4lzcgyhZr"
+  },
+  {
+   "name": "Rita Duran",
+   "spotifyId": "68YDypuDYscYEr1NINXXvN"
+  },
+  {
+   "name": "Skylja",
+   "spotifyId": "3qEtSYRwtrRvN25KHDEM43"
+  },
+  {
+   "name": "AXA Entertainment",
+   "spotifyId": "1fSVqth9GDwMOy4LUR8Pm4"
+  },
+  {
+   "name": "ChrisHoff",
+   "spotifyId": "6ug5PckRkU38BL0zrrMdQN"
+  },
+  {
+   "name": "Beatlodi",
+   "spotifyId": "4vyCmPlXHP39W8ADiNszP6"
+  },
+  {
+   "name": "AiMe Olsen",
+   "spotifyId": "5PDf5p0POr3d4eDkOa4Pom"
+  },
+  {
+   "name": "Echopulse90s",
+   "spotifyId": "7orQvgCASEDPfXCDGMRK09"
+  },
+  {
+   "name": "NovaCore",
+   "spotifyId": "7nXE5II7Bh8J3bygEGyB4H"
+  },
+  {
+   "name": "MAXIL",
+   "spotifyId": "2vrUipS5dZu71WCRCPCycG"
+  },
+  {
+   "name": "Soft Agenda",
+   "spotifyId": "447bepbhXYhX9Th3MBmtyA"
+  },
+  {
+   "name": "SubPilot",
+   "spotifyId": "3iwcgYM1kimq0Ndma8ZH9Z"
+  },
+  {
+   "name": "SG Universal Roster",
+   "spotifyId": "3SYLU7gNyMoGozjMRjyZJj"
+  },
+  {
+   "name": "Karl Ratsberger",
+   "spotifyId": "4lPT73FyOjQKtOgIfQP4dj"
+  },
+  {
+   "name": "Yurii Pafos",
+   "spotifyId": "7ig43T2sAPGco1NAGkLh73"
+  },
+  {
+   "name": "7FONSO",
+   "spotifyId": "7ybbIZsGC2JnlMCM1uT0uM"
+  },
+  {
+   "name": "Paige Lilith",
+   "spotifyId": "1HLEGm3jJoSoAT0bpRKaud"
+  },
+  {
+   "name": "Burn Union",
+   "spotifyId": "5D3FSXC86v89sjgCuQ5pJb"
+  },
+  {
+   "name": "jeremy hilliker",
+   "spotifyId": "0BaHfIzxoY9v3YyicygT6Q"
+  },
+  {
+   "name": "EchoSpace",
+   "spotifyId": "211nniUOFlyv8X0skQ9XMp",
+   "idOnly": true
+  },
+  {
+   "name": "kAIotic",
+   "spotifyId": "71gS7G6eWZOdETpIYDHh8A"
+  },
+  {
+   "name": "Mechanical Poetry",
+   "spotifyId": "6SfHKZZsECByJQZMSEis6K"
+  },
+  {
+   "name": "Sau5 Bau5",
+   "spotifyId": "1uyKuDGwX0s70tlzXqPP50"
+  },
+  {
+   "name": "The Experience of Sound",
+   "spotifyId": "0z0oXQt2BclJCtsBPrjSoU"
+  },
+  {
+   "name": "Adversary Music",
+   "spotifyId": "5FGMmLNKa4rl9BpNkpFix8"
+  },
+  {
+   "name": "VALHALLA FURY",
+   "spotifyId": "3q0EZwdyVM4qaBgFGsYvD8"
+  },
+  {
+   "name": "Sepia Lounge",
+   "spotifyId": "2UqWTOWTfywWnOXuy4yNMP"
+  },
+  {
+   "name": "DOMELGABOR",
+   "spotifyId": "3kWnOjbHr882mE8FjpSFxO"
+  },
+  {
+   "name": "Chris Tucker",
+   "spotifyId": "0RpKFIOzk9bwEXQbiYguar"
+  },
+  {
+   "name": "KOBIKO",
+   "spotifyId": "08oUKvdCokRsyiGTXZzhQN"
+  },
+  {
+   "name": "Aren & Lyra",
+   "spotifyId": "3eVuXHyStiYapWyXGvZoEN"
+  },
+  {
+   "name": "SPICY8",
+   "spotifyId": "3pmkrQ2QzIrXagYGt7Chko"
+  },
+  {
+   "name": "RV Royal Voice",
+   "spotifyId": "0NDNM9mvVliM0KlWBs2feM"
+  },
+  {
+   "name": "Robby Lovely",
+   "spotifyId": "0NZMWqj6w3u4pENvplHbKH"
+  },
+  {
+   "name": "AceOneMusic",
+   "spotifyId": "1ZnEDG4dKpjCM1DUiZda0I"
+  },
+  {
+   "name": "Colt Walker",
+   "spotifyId": "1F5Z7yLJJJmWe6rXFqgFFZ"
+  },
+  {
+   "name": "Noir Thorne",
+   "spotifyId": "26qrLeINWKHQPzbToRPBsz"
+  },
   {
    "name": "Freeze-X",
    "spotifyId": "1csDz2OuS5ue1PTfLhq9X9"
