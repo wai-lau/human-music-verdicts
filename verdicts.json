@@ -1,6 +1,6 @@
 {
   "name": "Human Music verdicts",
-  "updated": "2026-12-22T00:03:28.916Z",
+  "updated": "2026-12-23T00:03:31.300Z",
   "calibrated": true,
   "artists": [
     {
@@ -38,7 +38,7 @@
       "name": "Cinek",
       "verdict": "ai",
       "confidence": 100,
-      "checked": "2026-11-22"
+      "checked": "2026-12-22"
     },
     {
       "labelName": "Enlly Blue",
@@ -66,10 +66,16 @@
       "checked": "2026-12-02"
     },
     {
+      "name": "Kano Choir",
+      "verdict": "ai",
+      "confidence": 100,
+      "checked": "2026-12-22"
+    },
+    {
       "name": "Kimo Sounds",
       "verdict": "ai",
       "confidence": 100,
-      "checked": "2026-11-22"
+      "checked": "2026-12-22"
     },
     {
       "labelName": "Masters of Prophecy",
