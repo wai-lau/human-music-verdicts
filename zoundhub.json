@@ -2,8 +2,455 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-24T11:33:56.191Z",
+ "updated": "2026-12-25T11:39:52.560Z",
  "artists": [
+  {
+   "name": "Trixxy",
+   "spotifyId": "75GFvUgzdAVUjGybkq93ex",
+   "idOnly": true
+  },
+  {
+   "name": "KS369518",
+   "spotifyId": "4Otk1glaKSvNmRA9gRlA9J"
+  },
+  {
+   "name": "The Kid DeanLeo",
+   "spotifyId": "44UBWjPo4RAECewjeBszI0"
+  },
+  {
+   "name": "Jhett Monroe",
+   "spotifyId": "0cnT2gdCZHrBnYUgRmloGn"
+  },
+  {
+   "name": "RoFo",
+   "spotifyId": "7qQ1TqFxWTHh93IERhIjAJ"
+  },
+  {
+   "name": "The Meta Pets",
+   "spotifyId": "3nXnQHJWFiI8xUlwGMhUvC"
+  },
+  {
+   "name": "Soulful Cartographer",
+   "spotifyId": "69YyajX4Q4GwNGkpelPqiK"
+  },
+  {
+   "name": "Calder reed",
+   "spotifyId": "7avBxUOP6MiNR5gIPvs9xG"
+  },
+  {
+   "name": "Roy Garza",
+   "spotifyId": "3nd65IEHpFEEJC5eocrk88"
+  },
+  {
+   "name": "Trevor Sewell",
+   "spotifyId": "47MrcxMstkVkELyACPg5Vu"
+  },
+  {
+   "name": "Tucker Brennan",
+   "spotifyId": "1Oc3Wgyvv2tejl2fiq8y8D"
+  },
+  {
+   "name": "FeelingTheVibes",
+   "spotifyId": "6QNvBe6WOX3u2529OM8dRN"
+  },
+  {
+   "name": "RuneHaven",
+   "spotifyId": "3klxbcfdlqJKWSKu2tdrSl"
+  },
+  {
+   "name": "WESCO.",
+   "spotifyId": "1weOyt1E6dDV8tCgtdt8aI"
+  },
+  {
+   "name": "Ermo FAti",
+   "spotifyId": "2I9tbdBXwwC8o5fu8swp9Z"
+  },
+  {
+   "name": "Viola",
+   "spotifyId": "48bH5wnAuc5WCMkWc16f2a"
+  },
+  {
+   "name": "MITUB3R",
+   "spotifyId": "0KEJL9QQwCgtl2D2UfYtZg"
+  },
+  {
+   "name": "Schuzzz",
+   "spotifyId": "3fmIpJw9YPknefugNwEVVr"
+  },
+  {
+   "name": "Rolund",
+   "spotifyId": "5h1b0TK3vvriUG2KuPpcht"
+  },
+  {
+   "name": "Rebound X",
+   "spotifyId": "7sjuEQ2DYXRHweoz1v32Xz"
+  },
+  {
+   "name": "Alma Ritmo",
+   "spotifyId": "7xIK7QYbaGBfLJJsnHilQ1"
+  },
+  {
+   "name": "J. Wilder",
+   "spotifyId": "21MEampYQrXs8ngVLvECKT"
+  },
+  {
+   "name": "Remyklei",
+   "spotifyId": "7qogV24BU9kJIxCiApGeEP"
+  },
+  {
+   "name": "The Silver Echoes",
+   "spotifyId": "4xz4JgXacZSmh06JrS8pvn"
+  },
+  {
+   "name": "David Perrier",
+   "spotifyId": "1h2jwUbyIjXH1iBt7WIX2L"
+  },
+  {
+   "name": "Michael Asamoah",
+   "spotifyId": "1QMZfc8xRKgDnuYpxtNkZS"
+  },
+  {
+   "name": "Dj Candyman",
+   "spotifyId": "5Uudfkqkmd692v3fRn30yV"
+  },
+  {
+   "name": "OHTUNE MUSIC GENERATION",
+   "spotifyId": "0qNgWb8Cv06t2rHAOhDYaD"
+  },
+  {
+   "name": "Alexandre Frédérik",
+   "spotifyId": "7Cyo5KdKxPs6VjjBWREyiL"
+  },
+  {
+   "name": "Pinecone Whispers",
+   "spotifyId": "0Rl0ujeswTn5yHNusNySbv"
+  },
+  {
+   "name": "Astro M",
+   "spotifyId": "4K5LtrD4GQtwog7Ia453Eg"
+  },
+  {
+   "name": "DJ Lars",
+   "spotifyId": "38EGExXTiS9vnD31RxBmGo"
+  },
+  {
+   "name": "Trey James Music",
+   "spotifyId": "5lvvZBm8ABKI7zxRfjA9vj"
+  },
+  {
+   "name": "Dargenton David",
+   "spotifyId": "36zhsew3YdHqwvS2mei5a6"
+  },
+  {
+   "name": "Flavia Tash",
+   "spotifyId": "6Z0CNdjq5VjC9fiwc5pSz3"
+  },
+  {
+   "name": "Boimler",
+   "spotifyId": "6n2gZvbef63rmFShRDKz20"
+  },
+  {
+   "name": "FRISBY Project",
+   "spotifyId": "77RXKkwt18yiWndpkbxeie"
+  },
+  {
+   "name": "Old Rugged Cross",
+   "spotifyId": "1HFSNzCtFlmwKWw1K8DQo8"
+  },
+  {
+   "name": "Aleftina_13",
+   "spotifyId": "3wtaHtn3P7trxCm01vUOFM"
+  },
+  {
+   "name": "Kallistra",
+   "spotifyId": "3EycjRxXQX4uLuvC7bcnHG"
+  },
+  {
+   "name": "J Be Roc King",
+   "spotifyId": "5y07qNTnAapLnEhF4UzE4q"
+  },
+  {
+   "name": "Colt Ryder",
+   "spotifyId": "3Qwn3tGlPN6chWN4AKY02u"
+  },
+  {
+   "name": "KS.NICK",
+   "spotifyId": "2CW1blu2QLNK7UyKLYLn8O"
+  },
+  {
+   "name": "Wildfire Rhythms – J.L. Freeman",
+   "spotifyId": "1ZUQK6u85bNzsEeIHi2MVc"
+  },
+  {
+   "name": "Matheus Dias Martins",
+   "spotifyId": "7EVLx6V39awGv2PYOsE8fj"
+  },
+  {
+   "name": "SIGNALBORNE",
+   "spotifyId": "4grK29d7otcb6XhSqfpFsm"
+  },
+  {
+   "name": "Broken Citadel",
+   "spotifyId": "6KdHS3UXScUNXWGnb3HHUi"
+  },
+  {
+   "name": "Lasoro",
+   "spotifyId": "4p3aVRpm3B5ZeoF6cm0tQe"
+  },
+  {
+   "name": "TranceFORnations",
+   "spotifyId": "2hpiaiHMuUmtKPeVI7J7n5"
+  },
+  {
+   "name": "Sigma Squad",
+   "spotifyId": "0KS2AgfCifKg8CHLXkBqkL"
+  },
+  {
+   "name": "Mert Eser",
+   "spotifyId": "5ZW0W6oumIVKnSv1usoR2S"
+  },
+  {
+   "name": "Smoky Boots",
+   "spotifyId": "3f7TjTqae6SqrwMLWv5dgu"
+  },
+  {
+   "name": "Gaetano Saladino",
+   "spotifyId": "6bYsVfqO5Egp88wt9RPJBg"
+  },
+  {
+   "name": "HOZØNA",
+   "spotifyId": "0ZrnMUCRMJ4SNLC8iZYAZ0"
+  },
+  {
+   "name": "FrankyBL",
+   "spotifyId": "65BXq0OUpjO5EslmJha06Q"
+  },
+  {
+   "name": "JonSilva",
+   "spotifyId": "3wOCfbJLYEWbOANwF4Lvmw"
+  },
+  {
+   "name": "AURIVM",
+   "spotifyId": "7Fv8YdEXHVaPfxGbOye5RQ"
+  },
+  {
+   "name": "Dallas Reed",
+   "spotifyId": "0sEBWQ98LBTyjPX6Bztq7x"
+  },
+  {
+   "name": "Lady Prince Music Beyond Frequency",
+   "spotifyId": "3fAPp2OayernpRLePOaXbX"
+  },
+  {
+   "name": "Alan and The Disciples",
+   "spotifyId": "0YhRsJ4hp4RS5j14SS8Pvc"
+  },
+  {
+   "name": "EnrapturingCultures7766",
+   "spotifyId": "1ktKgr7cmNIyT69TsvtX67"
+  },
+  {
+   "name": "KULTØ",
+   "spotifyId": "3oAcAEYxImCn6yp84T2mZa"
+  },
+  {
+   "name": "UnisSon",
+   "spotifyId": "6xnzPXmXojkhplK94fll8S"
+  },
+  {
+   "name": "Dr. Galin Ganchev",
+   "spotifyId": "4gx0yHKmycLDDeycrU5aeA"
+  },
+  {
+   "name": "Twistter Music",
+   "spotifyId": "5hVQXYZGkvkY0LAkoJujHv"
+  },
+  {
+   "name": "Selixia Sol",
+   "spotifyId": "2iYzyJ3ShqnAGQGpfklciY"
+  },
+  {
+   "name": "OBIONE",
+   "spotifyId": "1ZdjyT1ujqxy8xQHcooB0Y"
+  },
+  {
+   "name": "SAMBA",
+   "spotifyId": "1QF1uturjHYuHHJL1I37vh"
+  },
+  {
+   "name": "Zerun",
+   "spotifyId": "5Es5fEuE2zbciJ0NVGWncH"
+  },
+  {
+   "name": "LUBLAND",
+   "spotifyId": "78z1pr6AiKft554ycVKoYl"
+  },
+  {
+   "name": "Cenia Soleil",
+   "spotifyId": "0n7YV3LT5LUu1l9s3EvDbp"
+  },
+  {
+   "name": "not that dad",
+   "spotifyId": "2uT7w5Vj4z6WKhb20d4wB8"
+  },
+  {
+   "name": "Knox Ryder",
+   "spotifyId": "54g38pVbWei4drcNVgeevZ"
+  },
+  {
+   "name": "Beau Lawson",
+   "spotifyId": "5HTwTUAZjvnU4Bfr5Ma2Tg"
+  },
+  {
+   "name": "Iva1una",
+   "spotifyId": "60oNy4xEM3XvPRsfay0CpA"
+  },
+  {
+   "name": "AndySetra",
+   "spotifyId": "4txUNpQCW9aS26Y6HXNEzE"
+  },
+  {
+   "name": "New Horizon Sky",
+   "spotifyId": "6xTtPQIFxq3CGOnTDixK3H"
+  },
+  {
+   "name": "Malcolm Coury",
+   "spotifyId": "3hlPnEphmzgUEkT10PQeLC"
+  },
+  {
+   "name": "Nord Raze",
+   "spotifyId": "4KFa6709WO2U0SagLdraVx"
+  },
+  {
+   "name": "IamSpirO",
+   "spotifyId": "3I7dyqQLVyzbf5TzjAyIRO"
+  },
+  {
+   "name": "Ghamandi Music",
+   "spotifyId": "0s8DZlulgkB7yojG7oUnVz"
+  },
+  {
+   "name": "Sound Provokers",
+   "spotifyId": "6tLhFoPNiaAJJdeRs256VT"
+  },
+  {
+   "name": "Ferrofluid",
+   "spotifyId": "6vcl2Nwv5TtpjFGzaxbWpQ"
+  },
+  {
+   "name": "Replicant Pulse",
+   "spotifyId": "1xZ56FTcRkz87aEenobIIY"
+  },
+  {
+   "name": "Taltunbilek",
+   "spotifyId": "7c0joL8e3wfWvzeV4lfqQt"
+  },
+  {
+   "name": "MC LOA",
+   "spotifyId": "0grDnn1kZhwoDXA7kSrxK6"
+  },
+  {
+   "name": "Null",
+   "spotifyId": "3eWfKmBcPPtZC8hNssSIiZ"
+  },
+  {
+   "name": "Synthesi",
+   "spotifyId": "4clSOzxqejByftsy8QSgKa"
+  },
+  {
+   "name": "Kxysh",
+   "spotifyId": "4M8yRedz1GCphqjZ9oSAZ7"
+  },
+  {
+   "name": "latepm",
+   "spotifyId": "7cRMzwS2zdVIelbTfP0zy6"
+  },
+  {
+   "name": "Ryker Boone",
+   "spotifyId": "3AhlJeVQVUUyPyCRThg0VK"
+  },
+  {
+   "name": "ONEDEEPMANN",
+   "spotifyId": "19Qad8kQXlUUmeeX2lWZvl"
+  },
+  {
+   "name": "Riptide Renegade",
+   "spotifyId": "0VrjsoMzADQdYPUWvEzntF"
+  },
+  {
+   "name": "Malissia Buchanan",
+   "spotifyId": "7tIwPHqysEg3RCcKGH70GV"
+  },
+  {
+   "name": "MASTER DADDY DEAREST",
+   "spotifyId": "2lyTpgu1i6cm1qk0WbBC8f"
+  },
+  {
+   "name": "Jaden Sprinz",
+   "spotifyId": "7vWqlQ3ufDNKaLbQHf3zGb"
+  },
+  {
+   "name": "U_o_U",
+   "spotifyId": "6aTZ09CO2ERDQIVyW8vLDU"
+  },
+  {
+   "name": "Triple Up Boys",
+   "spotifyId": "2UJMt0S07tunCkERL1DTGu"
+  },
+  {
+   "name": "Caleb wilder",
+   "spotifyId": "235ikTu6eC5Gc0Nu8WYfC0"
+  },
+  {
+   "name": "Altec",
+   "spotifyId": "3BM8syuIBz9NaNowr6Noka"
+  },
+  {
+   "name": "Crystal Vibe",
+   "spotifyId": "0bi44nBYUxma0Fs2mzXMmO",
+   "idOnly": true
+  },
+  {
+   "name": "MXMI",
+   "spotifyId": "0tJlToxPpKH5199YA9t2GW",
+   "idOnly": true
+  },
+  {
+   "name": "DJ HouseCats",
+   "spotifyId": "390AolWBY1zYhu2nt6CL3t"
+  },
+  {
+   "name": "Jeffrey Brassington",
+   "spotifyId": "7ukVZqOlN04FSAl1TJ0hXt"
+  },
+  {
+   "name": "Mike Federhofer",
+   "spotifyId": "1x9ZFRTOqGP8aQihKEsT4A"
+  },
+  {
+   "name": "Snow Kid Sune",
+   "spotifyId": "0sMcr27mJbgHgwc0ipartt"
+  },
+  {
+   "name": "Thyla",
+   "spotifyId": "39LxgrSn62v904tVEc0pD4"
+  },
+  {
+   "name": "Tecbros",
+   "spotifyId": "2Y4CiIbPTmxaYK1J0TiShJ"
+  },
+  {
+   "name": "Noll Zpänn",
+   "spotifyId": "70I69wUVJKVCt3OSV1Na4m"
+  },
+  {
+   "name": "GØDAN",
+   "spotifyId": "4i8zVRiPklTxq3OC3YXJWD"
+  },
+  {
+   "name": "ZIUL ILLEPRACS",
+   "spotifyId": "6a3KeGF6St7ITeAd99Kzae"
+  },
   {
    "name": "elmic",
    "spotifyId": "7fHuxaXH7vf6NyJW8W8BqK"
@@ -1002,7 +1449,8 @@
   },
   {
    "name": "Trixxy",
-   "spotifyId": "1oFx86pteeU0Ls26i7yqC2"
+   "spotifyId": "1oFx86pteeU0Ls26i7yqC2",
+   "idOnly": true
   },
   {
    "name": "Soulgenix",
