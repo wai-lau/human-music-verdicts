@@ -1,6 +1,6 @@
 {
   "name": "Human Music verdicts",
-  "updated": "2026-12-23T00:03:31.300Z",
+  "updated": "2026-12-26T00:03:35.894Z",
   "calibrated": true,
   "artists": [
     {
@@ -16,23 +16,11 @@
       "checked": "2026-12-21"
     },
     {
-      "labelName": "Breaking Rust",
+      "name": "Breaking Rust",
       "verdict": "ai",
       "confidence": 100,
-      "checked": "2026-11-25",
-      "spotifyId": "3h9rLaviiFj1TeEhdIRpP5",
-      "titles": [
-        "Livin’ on Borrowed Time",
-        "Walk My Walk",
-        "Hate me all you want",
-        "Whiskey don't talk back",
-        "No apologies left in me",
-        "Kicking Back At The Ground",
-        "Time don't stop",
-        "'The One's You Trust",
-        "Love Don't Live Here",
-        "Walk my line"
-      ]
+      "checked": "2026-12-25",
+      "spotifyId": "3h9rLaviiFj1TeEhdIRpP5"
     },
     {
       "name": "Cinek",
@@ -41,23 +29,11 @@
       "checked": "2026-12-22"
     },
     {
-      "labelName": "Enlly Blue",
+      "name": "Enlly Blue",
       "verdict": "ai",
       "confidence": 100,
-      "checked": "2026-11-25",
-      "spotifyId": "28W1qq34TByUcLOtkceRxp",
-      "titles": [
-        "Through My Soul",
-        "Never Felt Like This",
-        "Slow Sip of Solitude",
-        "Rust & Roses",
-        "Sweet Control",
-        "Fire in My Veins",
-        "City's Too Big",
-        "The Way You Move Me",
-        "Almost Said It",
-        "Love That Burns"
-      ]
+      "checked": "2026-12-25",
+      "spotifyId": "28W1qq34TByUcLOtkceRxp"
     },
     {
       "name": "Exolyte",
@@ -78,61 +54,25 @@
       "checked": "2026-12-22"
     },
     {
-      "labelName": "Masters of Prophecy",
+      "name": "Masters of Prophecy",
       "verdict": "ai",
       "confidence": 100,
-      "checked": "2026-11-25",
-      "spotifyId": "3vV6kgqJHi1rg46i4Iwzr1",
-      "titles": [
-        "Midnight Eyes",
-        "Phantom on the Radio",
-        "Glowstick Promises",
-        "Liquid Lightning",
-        "Too Busy For Love",
-        "After Midnight",
-        "Vibe Never Dies",
-        "Binary Whispers",
-        "Let's Take Flight",
-        "You're So Electric"
-      ]
+      "checked": "2026-12-25",
+      "spotifyId": "3vV6kgqJHi1rg46i4Iwzr1"
     },
     {
-      "labelName": "The Velvet Sundown",
+      "name": "The Velvet Sundown",
       "verdict": "ai",
       "confidence": 100,
-      "checked": "2026-11-25",
-      "spotifyId": "2GRtyAXWUiisGYub5SGMrb",
-      "titles": [
-        "Dust on the Wind",
-        "As the Silence Falls",
-        "Drift Beyond the Flame",
-        "The Wind Still Knows Our Name",
-        "From Deep Within",
-        "Smoke and Silence",
-        "Leave the Light On",
-        "Where War Remains",
-        "Rivers Run Free",
-        "End the Pain"
-      ]
+      "checked": "2026-12-25",
+      "spotifyId": "2GRtyAXWUiisGYub5SGMrb"
     },
     {
-      "labelName": "Velvet Sundown",
+      "name": "Velvet Sundown",
       "verdict": "ai",
       "confidence": 100,
-      "checked": "2026-11-25",
-      "spotifyId": "2AsPwXK5ZXIZl4oGDV4dFe",
-      "titles": [
-        "Painted Horizon",
-        "Flickerless",
-        "Opaline Fire",
-        "Kaleidoscope Dream",
-        "Rite of the Dawn",
-        "Pelmet Nights",
-        "Moonlit Mirage",
-        "Yo! Banana Boy",
-        "Golden Hour",
-        "The Lucid Mirage"
-      ]
+      "checked": "2026-12-25",
+      "spotifyId": "2AsPwXK5ZXIZl4oGDV4dFe"
     },
     {
       "name": "ZBDYZ",
