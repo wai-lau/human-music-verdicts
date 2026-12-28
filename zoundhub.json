@@ -2,8 +2,268 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-27T11:38:05.685Z",
+ "updated": "2026-12-28T11:36:28.525Z",
  "artists": [
+  {
+   "name": "VeroDk",
+   "spotifyId": "6Ne9hdhDloTxo0jUz5rJuu"
+  },
+  {
+   "name": "Sonic Sidekick",
+   "spotifyId": "1pIwoZHXswQosp7ectuQt8"
+  },
+  {
+   "name": "Noel Lexa Fael",
+   "spotifyId": "6jgtahNYSnYR1cWFCWVi2X"
+  },
+  {
+   "name": "Mist of Anatolia",
+   "spotifyId": "2LaMDggxOY2sJcSk95N6xk"
+  },
+  {
+   "name": "DEEP MOROZOV",
+   "spotifyId": "2280fbrlMY37oE8iRZMxrG"
+  },
+  {
+   "name": "Alexandre Verand",
+   "spotifyId": "5uVu2fAQ5VcI2SWpomH80f"
+  },
+  {
+   "name": "Rock Cover Project",
+   "spotifyId": "0ehWBnKbLJ7RqJkz8FEPwr"
+  },
+  {
+   "name": "El Redimido Soul",
+   "spotifyId": "3mRTISRz1ximg3pC4pTy2I"
+  },
+  {
+   "name": "Mantis Lab",
+   "spotifyId": "0vax8BRYkmoZcvc2uDR5sl"
+  },
+  {
+   "name": "DJ Lucio K",
+   "spotifyId": "14oXqcVaOWQVgVNqIDTjVP"
+  },
+  {
+   "name": "Rock Anatolian Roll",
+   "spotifyId": "1KLjq184UjZVAaviDGYlTq"
+  },
+  {
+   "name": "Mark wincell",
+   "spotifyId": "06fjpUp7PKntRGPbhscmam"
+  },
+  {
+   "name": "MAYA LUZ FAITH",
+   "spotifyId": "3ONH5z6uq5hes26cZqqsjS"
+  },
+  {
+   "name": "Querbeetmusik",
+   "spotifyId": "4kOLBru3tt0sxuWHDNpZtx"
+  },
+  {
+   "name": "BAM9",
+   "spotifyId": "2tQU29FrqqcugQpEm2UIdI"
+  },
+  {
+   "name": "THEYE",
+   "spotifyId": "5Y0qk6Ng1BYMs7d9tDYuI9"
+  },
+  {
+   "name": "Marie Assie",
+   "spotifyId": "42v7FwudMqpAlzSiflS7sI"
+  },
+  {
+   "name": "kappo music",
+   "spotifyId": "3eXmzJ0ivMGjCbNd2ny0Qn"
+  },
+  {
+   "name": "Bozkırın Frekansı",
+   "spotifyId": "0ZMZqBSU4nt7POBU9a0oMy"
+  },
+  {
+   "name": "Makamnâme",
+   "spotifyId": "2w6Os06B2kaZdKYgAw13FP"
+  },
+  {
+   "name": "Ozlip",
+   "spotifyId": "0hPUPnI1MqBQrgVApt4ads"
+  },
+  {
+   "name": "Meva Music",
+   "spotifyId": "2wA8Zc1W9xvUF4EzyLLXCu"
+  },
+  {
+   "name": "Amaçsızkafa",
+   "spotifyId": "6ySK8guxx5Ypw2I5zCAxVy"
+  },
+  {
+   "name": "Alp Tuselba",
+   "spotifyId": "6iPaCygsr5caqWTPVovsjI"
+  },
+  {
+   "name": "Martelli Giovanni",
+   "spotifyId": "6UesIZc6d8xSxQhC7WJkio"
+  },
+  {
+   "name": "Melodic Moments",
+   "spotifyId": "0z7WAprMInGEddwRPlOn9L"
+  },
+  {
+   "name": "Ash AI",
+   "spotifyId": "0c1PmtKRTZjHLHDsBuc4py"
+  },
+  {
+   "name": "Сергей Суновский",
+   "spotifyId": "5i3CbaxIssvmbSsFXC6ujm"
+  },
+  {
+   "name": "GAYANT",
+   "spotifyId": "5qfJnDlytEubSYQ5WRX4gM"
+  },
+  {
+   "name": "Safire Ray",
+   "spotifyId": "2wPtgeuXTlBHLS1NO8WN9k"
+  },
+  {
+   "name": "NONAME X",
+   "spotifyId": "2E0q6Dqx1xsyGHmYd3FCEG"
+  },
+  {
+   "name": "Azur Bliss",
+   "spotifyId": "1bZz4To9QvuB3sFoK97TSR"
+  },
+  {
+   "name": "Anatra",
+   "spotifyId": "6xC8pa45LWlyW40BmKHQNK"
+  },
+  {
+   "name": "FuseLab Music",
+   "spotifyId": "17gY8fIxSGe6J7kT0Q3BJj"
+  },
+  {
+   "name": "AFRO BLACK",
+   "spotifyId": "5nvy4j9FQGEflV1FdeOxN0"
+  },
+  {
+   "name": "Lucid Surfer",
+   "spotifyId": "0SU7B2vlKKAeXBzXl4QPUb"
+  },
+  {
+   "name": "Shine cora",
+   "spotifyId": "6KseVZaCnbYJl8fLUPQNiT"
+  },
+  {
+   "name": "Zuhayr Nakkash",
+   "spotifyId": "5I5aAr2ogrABYUPIIcdou6"
+  },
+  {
+   "name": "Saint Music",
+   "spotifyId": "6tqWJdvUORddXlbQ5fYB5f"
+  },
+  {
+   "name": "Outlaw Love",
+   "spotifyId": "0OjmrkTh7XjrbzvVFAjQO6"
+  },
+  {
+   "name": "staff21",
+   "spotifyId": "3rnjsnPi51aTUOonWTWrfF"
+  },
+  {
+   "name": "Iaqier",
+   "spotifyId": "3OLgOSrzPOSFwv1tje608h"
+  },
+  {
+   "name": "Kyra Sedgwick",
+   "spotifyId": "3E4gG0ksY3kEdURO4Yl7j5"
+  },
+  {
+   "name": "Korven Audio",
+   "spotifyId": "0tqXiIu9vgMvLTyisAdKtv"
+  },
+  {
+   "name": "From Anatolia With Love",
+   "spotifyId": "2jGpdqwIca4UBrwM21djQO"
+  },
+  {
+   "name": "DanielFlix",
+   "spotifyId": "53XzxnKBmMLoAiYk4qWXbK"
+  },
+  {
+   "name": "Turkish Nomadic",
+   "spotifyId": "2tJKRoIqCb9J2H8YaDo9EB"
+  },
+  {
+   "name": "Blok67",
+   "spotifyId": "1wGw4aKDb1ESvB22oDoczU"
+  },
+  {
+   "name": "Aria艾莉亞",
+   "spotifyId": "6dwQagp8SccnVqd4IVKYaJ"
+  },
+  {
+   "name": "HealingWoman358",
+   "spotifyId": "6SJVEQLbiVaMg1NIbY1LW6"
+  },
+  {
+   "name": "Kurt Wilson",
+   "spotifyId": "4rkRRTc787339GVv3fS4T5"
+  },
+  {
+   "name": "The Anadolians",
+   "spotifyId": "6UN2bYWw7yIQK10B38is4i"
+  },
+  {
+   "name": "DerunLab",
+   "spotifyId": "2Gw9cKcV7jrOgegHoFnA7U"
+  },
+  {
+   "name": "Anatolian Placebo",
+   "spotifyId": "0uZooSuTrsk8n5o5OQapDx"
+  },
+  {
+   "name": "Pelaperi",
+   "spotifyId": "1j5Ztc4PQG0DhJXqnvunez"
+  },
+  {
+   "name": "Barbēlō Qōl El",
+   "spotifyId": "1XPiIqpH9JfZCpdyRh7zqG"
+  },
+  {
+   "name": "Marian Abbey Choir",
+   "spotifyId": "2fCKw2ZwHlJ6P1UQOL2lVQ"
+  },
+  {
+   "name": "Stewart Beades",
+   "spotifyId": "3on12dgxzzZxV0qGDHM8cn"
+  },
+  {
+   "name": "Ruckers",
+   "spotifyId": "0JLb72PgQ4fUTrYjxhZ2V0"
+  },
+  {
+   "name": "Exit After Dawn",
+   "spotifyId": "7eAkmGXRv9s7K0FUMO8TGh"
+  },
+  {
+   "name": "Pulsebender",
+   "spotifyId": "0ZtJJnQSRXFP8Wg6yGTWrZ"
+  },
+  {
+   "name": "ХИТЫ ИНАЧЕ",
+   "spotifyId": "5LwGRVeUe5HxHqDql9cBbq"
+  },
+  {
+   "name": "Echoes Anatolia",
+   "spotifyId": "37Lg3I8Wo3ku0xZC5VABRa"
+  },
+  {
+   "name": "Peter Vielmetti",
+   "spotifyId": "4GSuy2WLgD1ZldFtUduSPH"
+  },
+  {
+   "name": "KageYume",
+   "spotifyId": "3ykI0ycocr0t4SXKBLF3s0"
+  },
   {
    "name": "Algorithm of Anatolia",
    "spotifyId": "4eg3absDIQw4iDB5u5SkzU"
