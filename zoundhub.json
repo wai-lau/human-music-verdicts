@@ -2,8 +2,292 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-28T11:36:28.525Z",
+ "updated": "2026-12-29T11:38:43.275Z",
  "artists": [
+  {
+   "name": "Kdr Glmz",
+   "spotifyId": "772145icdNzjDURd2w5UMy"
+  },
+  {
+   "name": "AdaFlow",
+   "spotifyId": "0l1hDKHpN1lhezNltiLkUy"
+  },
+  {
+   "name": "AISOUNDMAX",
+   "spotifyId": "5A3rf0kLxyWtpxxjhxJxZi"
+  },
+  {
+   "name": "Disko Anadolu",
+   "spotifyId": "5XFHJHPHRPm3iNuZq8hFVb"
+  },
+  {
+   "name": "7 Uyuyanlar",
+   "spotifyId": "72zXjHWRHJ0jRQFqVXpOrU"
+  },
+  {
+   "name": "memet",
+   "spotifyId": "5u4aAKyeuciC5mlSWyqvco"
+  },
+  {
+   "name": "Nova Turca Musica",
+   "spotifyId": "2p6CMbwwNZ8rkierMfx5qd"
+  },
+  {
+   "name": "PascalB",
+   "spotifyId": "6gOfAZZ3kqm3a3j5T13591"
+  },
+  {
+   "name": "BeautyIrennn",
+   "spotifyId": "4Wu8RS4ojcEZCljPTXIUVJ"
+  },
+  {
+   "name": "Anatolian Cover",
+   "spotifyId": "79jnh4v9kTcGFjtKaTQjWW"
+  },
+  {
+   "name": "Biblia y cancióm",
+   "spotifyId": "02yon1bP6Xo6Hl4ehxo1UM"
+  },
+  {
+   "name": "Nurettin Karabulut",
+   "spotifyId": "7czGQk1zRRn1UjU3Yht9Je"
+  },
+  {
+   "name": "AiGENT",
+   "spotifyId": "2s3tu255jI5HtJgtQLOPDM"
+  },
+  {
+   "name": "The Kisha",
+   "spotifyId": "3xkVID5bp2pl5d6kd4Mkrc"
+  },
+  {
+   "name": "Nocturne PH",
+   "spotifyId": "3qrR0aqXf5BgNEjHPECh9u"
+  },
+  {
+   "name": "minəHøuse",
+   "spotifyId": "2gTSc66IavFMYjX6u71Spu"
+  },
+  {
+   "name": "Hakan E.",
+   "spotifyId": "2DHi1NXO5GkDE4x58yiAzQ"
+  },
+  {
+   "name": "AI Sapphire - Relax & Mental Balance",
+   "spotifyId": "1NpfbasSoujUjlp7oF8By3"
+  },
+  {
+   "name": "ANADOLU TINILARI",
+   "spotifyId": "3g8hjD7BPaF5skDKEmZuTA"
+  },
+  {
+   "name": "Herz Rap",
+   "spotifyId": "0pQZqcKjLgBNyai0mxXti1"
+  },
+  {
+   "name": "DJ IonMay",
+   "spotifyId": "17szwQZiZVtCUt7FSNVp3w"
+  },
+  {
+   "name": "Berkoloji",
+   "spotifyId": "2GnfGOcrOITpRqkEGUY47t"
+  },
+  {
+   "name": "Sakil",
+   "spotifyId": "0blvs50MaZU0qFL8J0sBJg"
+  },
+  {
+   "name": "Lume Anatolian",
+   "spotifyId": "7ExrfNoO2yoQWlrv1VFwxC"
+  },
+  {
+   "name": "Art Of Techno",
+   "spotifyId": "6wceHZszuGDwDjhlSzx3hX"
+  },
+  {
+   "name": "Albi69",
+   "spotifyId": "5iCqI0vIdCfqDTrTst6WCf"
+  },
+  {
+   "name": "Whispering Soul Blues",
+   "spotifyId": "0O49lRF5Z7EGWKJ32bKBfC"
+  },
+  {
+   "name": "Dj Mario Lima",
+   "spotifyId": "2R149wMZbLgthoielOLO95"
+  },
+  {
+   "name": "NDOLX",
+   "spotifyId": "4eJXWzXA0rswBbthzr9d9o"
+  },
+  {
+   "name": "NRVB",
+   "spotifyId": "4KVIDr0gjxP5TaaTLMR05Q"
+  },
+  {
+   "name": "Deneysel Türküler",
+   "spotifyId": "4MoLMgy7rnGbwF41QwAbs7"
+  },
+  {
+   "name": "Deep Nocter",
+   "spotifyId": "6KxMaQDX19csngHc4lCt6v"
+  },
+  {
+   "name": "istiyorus",
+   "spotifyId": "4IXynrY9HwkXQzOBteeDzx"
+  },
+  {
+   "name": "MAVÉLLE NYX",
+   "spotifyId": "2Pqo95KoPHonRSlOTsJCJv"
+  },
+  {
+   "name": "Golden Folks Tr",
+   "spotifyId": "5s0WTQgZUMboywJXiOA92t"
+  },
+  {
+   "name": "StarBeat0723",
+   "spotifyId": "7tTMFHd9IDHB0fh9V57wTz"
+  },
+  {
+   "name": "Lucerna Harmonia",
+   "spotifyId": "5NuGB6RcmKbfg35jvbU0me"
+  },
+  {
+   "name": "Rock Out Band",
+   "spotifyId": "5KCZCTzqU0FBgfq4c7BAuV"
+  },
+  {
+   "name": "Mythic Mystic Music",
+   "spotifyId": "0KHoNoS1ijQuEkBN6SKsdJ"
+  },
+  {
+   "name": "RETRO REWIND",
+   "spotifyId": "28L10J2rCqtAFuBRBLQ6Yz"
+  },
+  {
+   "name": "R.Romanovskyi",
+   "spotifyId": "5xYm6bxcmzssklnQpTNrMw"
+  },
+  {
+   "name": "Takata",
+   "spotifyId": "7xuJI1rEld6q9lTQdFkuI2"
+  },
+  {
+   "name": "notsong",
+   "spotifyId": "7faK2V9NmVxc5g3dSz41bD"
+  },
+  {
+   "name": "Mai Official",
+   "spotifyId": "1n7bnzDF9Nn67a2BjaLatJ"
+  },
+  {
+   "name": "THE JACK BAND",
+   "spotifyId": "2l0W5WRfAtKdrqLUhUGQoM"
+  },
+  {
+   "name": "Roslavlskiy",
+   "spotifyId": "3l8XYGsHaocsZIkkMV63ZX"
+  },
+  {
+   "name": "ANTHONYcountry",
+   "spotifyId": "76tw0bBQZMM8u6h91YXlfQ"
+  },
+  {
+   "name": "FOR FUN ラジオタイム Music",
+   "spotifyId": "6ayLN2A6GaBhtXgL6tK6u6"
+  },
+  {
+   "name": "Sound Factory Anatolia",
+   "spotifyId": "6xqe62ZkO9MuK5bSIrbqoE"
+  },
+  {
+   "name": "AnadoriA",
+   "spotifyId": "7KgPKLsOmbUXTEDkasEBrM"
+  },
+  {
+   "name": "Derin Su",
+   "spotifyId": "6m26Ln6oAesK7g6XRdCNsO"
+  },
+  {
+   "name": "Salmo 138",
+   "spotifyId": "7E9lxjxwNVojeV5DZZPfci"
+  },
+  {
+   "name": "KAW",
+   "spotifyId": "5MXYC55ugXEOj3ksDBQ2Lj"
+  },
+  {
+   "name": "Firme Flow",
+   "spotifyId": "4ZyAxSbtCWlRTRXCqSP6HF"
+  },
+  {
+   "name": "Retrogram",
+   "spotifyId": "3vz6eeV3SVZxLgPcVGhbiC"
+  },
+  {
+   "name": "W/Love",
+   "spotifyId": "18kODwLBBXFBBKuSCUPLNt"
+  },
+  {
+   "name": "Painforge Kane",
+   "spotifyId": "347ojA33WXmPA9iJe6mMg2"
+  },
+  {
+   "name": "Mlenny",
+   "spotifyId": "39J1NucPddqij265zPr9rM"
+  },
+  {
+   "name": "SilvurLiningsOfficial",
+   "spotifyId": "3pHoKUN36WZ0IeLKFyPaQO"
+  },
+  {
+   "name": "LF Kaiju",
+   "spotifyId": "4q95asiLpjPNRhlOokI73z"
+  },
+  {
+   "name": "Zelnara",
+   "spotifyId": "5wT1kid8ThsealchllM28n"
+  },
+  {
+   "name": "Salmo Music Fe",
+   "spotifyId": "3n2UJg8JvePsUdO1QrZHAR"
+  },
+  {
+   "name": "Zokid",
+   "spotifyId": "2lv5B4uHZVnJ2jSyWgwNf5"
+  },
+  {
+   "name": "Anatolian Band",
+   "spotifyId": "3QAghn6zH2uIIqOq4Mct5d"
+  },
+  {
+   "name": "AG-Music Studio",
+   "spotifyId": "2yRJiWqmVyB1TlgqLetw3E"
+  },
+  {
+   "name": "ANSLorj",
+   "spotifyId": "2St8T9NuhHYh8MSAeacFYq"
+  },
+  {
+   "name": "PASKO",
+   "spotifyId": "1TbJ5VdPg9hBkOuJKak9xT"
+  },
+  {
+   "name": "Lost Groove Records",
+   "spotifyId": "5iPyRjOsB3lSHFL5ObPT8a"
+  },
+  {
+   "name": "Simple Faith with Avon",
+   "spotifyId": "1V1YTkcSM1rCR85N9IPNgA"
+  },
+  {
+   "name": "MeşkMahal",
+   "spotifyId": "3alGOSC5sxft3cqNXEH5Rt"
+  },
+  {
+   "name": "VeloCittyMusic",
+   "spotifyId": "6Y9jwlWM6iHRnkBQvp7val"
+  },
   {
    "name": "VeroDk",
    "spotifyId": "6Ne9hdhDloTxo0jUz5rJuu"
