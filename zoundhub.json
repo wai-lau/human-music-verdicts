@@ -2,8 +2,80 @@
  "name": "Zoundhub",
  "source": "https://zoundhub.com",
  "note": "Artists Zoundhub rates 5 with Deezer's AI label, debut 2020 or later, mirrored once a day by Human Music. Zoundhub calls its rating \"an AI signal, not a verified classification\". A name Zoundhub also gives a low-rated artist matches by Spotify ID only (idOnly).",
- "updated": "2026-12-29T11:38:43.275Z",
+ "updated": "2026-12-30T11:38:46.170Z",
  "artists": [
+  {
+   "name": "CHILL BOOK tapes",
+   "spotifyId": "6gb3gwEqstjThMbgownnMD"
+  },
+  {
+   "name": "Prisca Gift",
+   "spotifyId": "3xxtqwjkXdesCjFbAFYFcy"
+  },
+  {
+   "name": "Julian's Friends",
+   "spotifyId": "7nj5nCRqbI0itaQRXjn3W6"
+  },
+  {
+   "name": "BuzzEar",
+   "spotifyId": "0wAaDbvtKy9Ud6X7ygtSwV"
+  },
+  {
+   "name": "De Un Flamenco",
+   "spotifyId": "6qpf1XzFVkdB2ClUBxbgvy"
+  },
+  {
+   "name": "MusicBizz",
+   "spotifyId": "6pYUndDiUMLGdtIiBKBUj8"
+  },
+  {
+   "name": "Ella Shyne",
+   "spotifyId": "5h3XdBiGoiFeL7b4SA6bCZ"
+  },
+  {
+   "name": "Enter Nikshumika",
+   "spotifyId": "344Yq9s1b7FVG11GmAE8HC"
+  },
+  {
+   "name": "Gyzem Müzik",
+   "spotifyId": "4wzx1bM4lkwAeYADrEPuN5"
+  },
+  {
+   "name": "Dakes Art production",
+   "spotifyId": "03z6UlxR2GaC6MFZN04HWl"
+  },
+  {
+   "name": "Atagerge",
+   "spotifyId": "3iyVKjZzanRtfzsZlfU2ch"
+  },
+  {
+   "name": "VoityK-IrynaVoitychuk",
+   "spotifyId": "5BW4S0nfpX2V8W4MpkHVK2"
+  },
+  {
+   "name": "K1NEEX",
+   "spotifyId": "4tkH5uKZ0SvLNYPhML8rvx"
+  },
+  {
+   "name": "Anatolian Aşık",
+   "spotifyId": "5vEH5vvrZwYrJyzF7E269X"
+  },
+  {
+   "name": "AITunez Music",
+   "spotifyId": "3IpyOBy3A5RLEZcZNzRYBa"
+  },
+  {
+   "name": "BahaVibe",
+   "spotifyId": "7k2oa1MJy7ZRQVEQKv4KZI"
+  },
+  {
+   "name": "ZURAK",
+   "spotifyId": "6lYzRkAQOva6d1PBQXULOj"
+  },
+  {
+   "name": "Sihirli Şarkılar",
+   "spotifyId": "7a9MhzVjN63dIASVAdyROT"
+  },
   {
    "name": "Kdr Glmz",
    "spotifyId": "772145icdNzjDURd2w5UMy"
